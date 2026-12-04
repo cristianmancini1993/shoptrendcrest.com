@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 NEW_ID = "AW-18510622150"
-OLD_IDS = ("AW-18421302840", "AW-18360728507", "AW-18390079985")
+OLD_IDS = ("AW-OLD1", "AW-18360728507", "AW-18390079985")
 PURCHASE_SEND_TO = f"{NEW_ID}/xfhbCIrl7bUdEMbbxvpE"
 
 OLD_SEND_TO_RE = re.compile(

@@ -113,12 +113,12 @@ function redirectToThankYou(form) {
   var tyInput = form.querySelector('[name="thankyoupage"]');
   var tyURL = (tyInput && tyInput.value) || ((window.SITE_CONFIG || {}).THANKYOU_URL) || '/it/valmora/thank-you.html';
 
-  if (window.appendGadgetshifthubTrackingParams && window.getGadgetshifthubTrackingContext) {
-    tyURL = window.appendGadgetshifthubTrackingParams(tyURL, window.getGadgetshifthubTrackingContext());
+  if (window.appendLegacyTrackingParams && window.getLegacyTrackingContext) {
+    tyURL = window.appendLegacyTrackingParams(tyURL, window.getLegacyTrackingContext());
   }
 
-  if (window.markGadgetshifthubCashboltSubmit) {
-    window.markGadgetshifthubCashboltSubmit();
+  if (window.markLegacyCashboltSubmit) {
+    window.markLegacyCashboltSubmit();
   }
   if (window.trackLead) {
     window.trackLead();
