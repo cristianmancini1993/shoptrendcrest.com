@@ -10,6 +10,6 @@
   <rect x="270" y="240" width="120" height="70" rx="8" fill="#38bdf8"/>
   <circle cx="520" cy="280" r="28" fill="#e2231a"/>
   <rect x="300" y="460" width="200" height="28" rx="8" fill="#64748b"/>
-  <text x="400" y="560" text-anchor="middle" font-family="Poppins,Segoe UI,sans-serif" font-size="36" font-weight="800" fill="#14181f">Kemppi™</text>
+  <text x="400" y="560" text-anchor="middle" font-family="Poppins,Segoe UI,sans-serif" font-size="36" font-weight="800" fill="#14181f">FERVIO™</text>
   <text x="400" y="610" text-anchor="middle" font-family="Poppins,Segoe UI,sans-serif" font-size="18" fill="#5b6472">Replace with kit.png</text>
 </svg>
