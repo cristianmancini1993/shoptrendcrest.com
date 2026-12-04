@@ -10,46 +10,45 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-COMPANY = "WHATECH MOBILE CO., LIMITED"
+COMPANY = "CAPITALADV S.R.L."
 DOMAIN = "shoptrendcrest.com"
 
 ADDRESS_LINES = [
-    "Room 505, 5th floor, Beverley Commercial Centre",
-    "87-105 Chatham Road South",
-    "Tsim Sha Tsui",
-    "Kowloon",
+    "Corso Buenos Aires 64",
+    "20124 Milan",
+    "Italy",
 ]
 
 LOCALE = {
-    "bg": {"powered": "Задвижвано от", "hong_kong": "Хонконг", "rights": "Всички права запазени."},
-    "cz": {"powered": "Provozuje", "hong_kong": "Hongkong", "rights": "Všechna práva vyhrazena."},
-    "de": {"powered": "Bereitgestellt von", "hong_kong": "Hongkong", "rights": "Alle Rechte vorbehalten."},
-    "ee": {"powered": "Powered by", "hong_kong": "Hongkong", "rights": "Kõik õigused kaitstud."},
-    "en": {"powered": "Powered by", "hong_kong": "Hong Kong", "rights": "All rights reserved."},
-    "es": {"powered": "Operado por", "hong_kong": "Hong Kong", "rights": "Todos los derechos reservados."},
-    "fr": {"powered": "Propulsé par", "hong_kong": "Hong Kong", "rights": "Tous droits réservés."},
-    "gr": {"powered": "Powered by", "hong_kong": "Χονγκ Κονγκ", "rights": "All rights reserved."},
-    "hr": {"powered": "Pokreće", "hong_kong": "Hong Kong", "rights": "Sva prava pridržana."},
-    "hu": {"powered": "Üzemelteti", "hong_kong": "Hongkong", "rights": "Minden jog fenntartva."},
-    "it": {"powered": "Gestito da", "hong_kong": "Hong Kong", "rights": "Tutti i diritti riservati."},
-    "lt": {"powered": "Prižiūri", "hong_kong": "Honkongas", "rights": "Visos teisės saugomos."},
-    "lv": {"powered": "Nodrošina", "hong_kong": "Honkonga", "rights": "Visas tiesības aizsargātas."},
-    "pl": {"powered": "Obsługiwane przez", "hong_kong": "Hongkong", "rights": "Wszelkie prawa zastrzeżone."},
-    "pt": {"powered": "Operado por", "hong_kong": "Hong Kong", "rights": "Todos os direitos reservados."},
-    "ro": {"powered": "Operat de", "hong_kong": "Hong Kong", "rights": "Toate drepturile rezervate."},
-    "si": {"powered": "Poganja", "hong_kong": "Hongkong", "rights": "Vse pravice pridržane."},
-    "sk": {"powered": "Prevádzka", "hong_kong": "Hongkong", "rights": "Všetky práva vyhradené."},
+    "bg": {"powered": "Задвижвано от", "hong_kong": "OldCityBG", "rights": "Всички права запазени."},
+    "cz": {"powered": "Provozuje", "hong_kong": "OldCity", "rights": "Všechna práva vyhrazena."},
+    "de": {"powered": "Bereitgestellt von", "hong_kong": "OldCity", "rights": "Alle Rechte vorbehalten."},
+    "ee": {"powered": "Powered by", "hong_kong": "OldCity", "rights": "Kõik õigused kaitstud."},
+    "en": {"powered": "Powered by", "hong_kong": "OldCity", "rights": "All rights reserved."},
+    "es": {"powered": "Operado por", "hong_kong": "OldCity", "rights": "Todos los derechos reservados."},
+    "fr": {"powered": "Propulsé par", "hong_kong": "OldCity", "rights": "Tous droits réservés."},
+    "gr": {"powered": "Powered by", "hong_kong": "OldCityGR", "rights": "All rights reserved."},
+    "hr": {"powered": "Pokreće", "hong_kong": "OldCity", "rights": "Sva prava pridržana."},
+    "hu": {"powered": "Üzemelteti", "hong_kong": "OldCity", "rights": "Minden jog fenntartva."},
+    "it": {"powered": "Gestito da", "hong_kong": "OldCity", "rights": "Tutti i diritti riservati."},
+    "lt": {"powered": "Prižiūri", "hong_kong": "OldCityLT", "rights": "Visos teisės saugomos."},
+    "lv": {"powered": "Nodrošina", "hong_kong": "OldCityLV", "rights": "Visas tiesības aizsargātas."},
+    "pl": {"powered": "Obsługiwane przez", "hong_kong": "OldCity", "rights": "Wszelkie prawa zastrzeżone."},
+    "pt": {"powered": "Operado por", "hong_kong": "OldCity", "rights": "Todos os direitos reservados."},
+    "ro": {"powered": "Operat de", "hong_kong": "OldCity", "rights": "Toate drepturile rezervate."},
+    "si": {"powered": "Poganja", "hong_kong": "OldCity", "rights": "Vse pravice pridržane."},
+    "sk": {"powered": "Prevádzka", "hong_kong": "OldCity", "rights": "Všetky práva vyhradené."},
 }
 
-HONG_KONG_VARIANTS = {"Hong Kong", "Hongkong", "Hongkongis", "Honkongas", "Honkonga", "Χονγκ Κονγκ", "Хонконг"}
+HONG_KONG_VARIANTS = {"OldCity", "OldCity", "OldCityEE", "OldCityLT", "OldCityLV", "OldCityGR", "OldCityBG"}
 
 COMPANY_LI_RE = re.compile(
-    r"\s*<li>(?:<strong>)?WHATECH MOBILE CO\., LIMITED(?:</strong>)?</li>\s*",
+    r"\s*<li>(?:<strong>)?OLDCOMPANY MOBILE CO\., LIMITED(?:</strong>)?</li>\s*",
     re.IGNORECASE,
 )
 SINGLE_ADDRESS_LI_RE = re.compile(
-    r"\s*<li>Room 505, 5th floor, Beverley Commercial Centre, "
-    r"87-105 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong</li>\s*",
+    r"\s*<li>Room 505, 5th floor, OldBuilding, "
+    r"87-105 OldStreet, OldDistrict, OldRegion, OldCity</li>\s*",
     re.IGNORECASE,
 )
 FOOTER_RE = re.compile(r"<footer class=\"site-footer\"[^>]*>.*?</footer>", re.DOTALL | re.IGNORECASE)
@@ -106,7 +105,7 @@ def extract_rights(old_bottom: str, locale: str) -> str:
     if m:
         text = re.sub(r"<[^>]+>", "", m.group(1)).strip()
         text = re.sub(r"\s+", " ", text)
-        if text and "WHATECH" not in text.upper():
+        if text and "OLDCOMPANY" not in text.upper():
             if not text.endswith("."):
                 text += "."
             return text

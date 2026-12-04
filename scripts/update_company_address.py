@@ -12,41 +12,41 @@ NEW_COMPANY = "Northstar Digital Growth LLC"
 
 OLD_ADDRESS_FULL = (
     "Flat/RM07, 19F, Kodak House II, 39 Healthy street East, "
-    "North Point, Hong Kong Island, Hong Kong"
+    "North Point, OldIsland, OldCity"
 )
 NEW_ADDRESS_FULL = "32 N Gould St., Sheridan, WY 82801, Statele Unite"
 
-OLD_ADDRESS_SHORT = "39 Healthy street East, North Point, Hong Kong Island, Hong Kong"
+OLD_ADDRESS_SHORT = "39 Healthy street East, North Point, OldIsland, OldCity"
 
 REPLACEMENTS = [
     (OLD_COMPANY, NEW_COMPANY),
     (OLD_ADDRESS_FULL, NEW_ADDRESS_FULL),
     (OLD_ADDRESS_SHORT, NEW_ADDRESS_FULL),
     (
-        "Flat/RM07, 19F, Kodak House II<br>\n39 Healthy street East, North Point<br>\nHong Kong Island, Hong Kong",
+        "Flat/RM07, 19F, Kodak House II<br>\n39 Healthy street East, North Point<br>\nOldIsland, OldCity",
         "32 N Gould St.<br>\nSheridan, WY 82801<br>\nStatele Unite",
     ),
     (
-        "Flat/RM07, 19F, Kodak House II<br>\r\n39 Healthy street East, North Point<br>\r\nHong Kong Island, Hong Kong",
+        "Flat/RM07, 19F, Kodak House II<br>\r\n39 Healthy street East, North Point<br>\r\nOldIsland, OldCity",
         "32 N Gould St.<br>\r\nSheridan, WY 82801<br>\r\nStatele Unite",
     ),
     (
-        "Flat/RM07, 19F, Kodak House II<br>\n39 Healthy street East, North Point<br>\nHong Kong Island, Hong Kong<br>",
+        "Flat/RM07, 19F, Kodak House II<br>\n39 Healthy street East, North Point<br>\nOldIsland, OldCity<br>",
         "32 N Gould St.<br>\nSheridan, WY 82801<br>\nStatele Unite<br>",
     ),
     (
-        '      "Flat/RM07, 19F, Kodak House II",\n      "39 Healthy street East, North Point, Hong Kong Island, Hong Kong"',
+        '      "Flat/RM07, 19F, Kodak House II",\n      "39 Healthy street East, North Point, OldIsland, OldCity"',
         '      "32 N Gould St.",\n      "Sheridan, WY 82801, Statele Unite"',
     ),
-    ("North Point, Hong Kong", "Sheridan, WY, Statele Unite"),
-    ("North Point, Hong Kong Island, Hong Kong", "Sheridan, WY 82801, Statele Unite"),
+    ("North Point, OldCity", "Sheridan, WY, Statele Unite"),
+    ("North Point, OldIsland, OldCity", "Sheridan, WY 82801, Statele Unite"),
     (
-        "headquarters in 39 Healthy street East, North Point, Hong Kong Island, Hong Kong",
+        "headquarters in 39 Healthy street East, North Point, OldIsland, OldCity",
         "headquarters at 32 N Gould St., Sheridan, WY 82801, Statele Unite",
     ),
     ("Flat/RM07, 19F, Kodak House II", "32 N Gould St."),
     ("39 Healthy street East, North Point", "Sheridan, WY 82801"),
-    ("Hong Kong Island, Hong Kong", "Statele Unite"),
+    ("OldIsland, OldCity", "Statele Unite"),
 ]
 
 EXTENSIONS = {".html", ".json", ".py", ".xml", ".sh"}

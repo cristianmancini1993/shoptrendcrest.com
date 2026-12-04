@@ -166,7 +166,7 @@ IT_STRINGS: dict[str, str | list[str] | tuple[str, ...]] = {
     ),
     "footer_tagline": "Prodotti selezionati per casa, giardino e vita quotidiana. Pagamento alla consegna in 18 paesi europei.",
     "footer_powered_top": "shoptrendcrest.com — Offerto da CAPITALADV S.R.L.",
-    "footer_powered_bottom": "shoptrendcrest.com — Offerto da CAPITALADV S.R.L.. Tutti i diritti riservati.",
+    "footer_powered_bottom": "shoptrendcrest.com — Offerto da CAPITALADV S.R.L. Tutti i diritti riservati.",
     "info": "Informazioni",
     "about": "Chi siamo",
     "contact": "Contattaci",

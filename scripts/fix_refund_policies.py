@@ -585,8 +585,8 @@ def render_page(geo, loc):
 def fix_fr_footers():
     for path in ROOT.glob("fr/*.html"):
         text = path.read_text(encoding="utf-8")
-        if "CORA S.R.L." in text:
-            path.write_text(text.replace("CORA S.R.L.", COMPANY), encoding="utf-8")
+        if "OLDCOMPANY2" in text:
+            path.write_text(text.replace("OLDCOMPANY2", COMPANY), encoding="utf-8")
             print(f"Fixed footer in {path.relative_to(ROOT)}")
 
 

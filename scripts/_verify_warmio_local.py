@@ -34,7 +34,7 @@ def main() -> int:
                 failed.append(f"{offer} {suffix}: English About us")
             if "All rights reserved" in html:
                 failed.append(f"{offer} {suffix}: English rights")
-            if "Powered by WHATECH" in html:
+            if "Powered by OLDCOMPANY" in html:
                 failed.append(f"{offer} {suffix}: English Powered by")
         lp = (ROOT / geo / f"warmio-{offer}" / "index.html").read_text(encoding="utf-8")
         labs = re.findall(

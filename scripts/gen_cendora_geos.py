@@ -210,7 +210,7 @@ def apply_footer(html: str, tr: dict, geo: str) -> str:
     powered_top = tr.get("footer_powered_top", "")
     if powered_top:
         html = html.replace(
-            "shoptrendcrest.com — Offerto da WHATECH MOBILE CO., LIMITED</p>",
+            "shoptrendcrest.com — Offerto da CAPITALADV S.R.L.</p>",
             f"{powered_top}</p>",
             1,
         )

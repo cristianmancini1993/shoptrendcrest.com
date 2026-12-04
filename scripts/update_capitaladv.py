@@ -34,7 +34,7 @@ ITALY_LOCALE = {
 }
 
 OLD_COMPANIES = (
-    "WHATECH MOBILE CO., LIMITED",
+    "CAPITALADV S.R.L.",
     "Netmart LLC",
     "Vicequattrostrade Srl",
     "Christafaro Italia S.r.l.",
@@ -43,20 +43,19 @@ OLD_COMPANIES = (
 )
 
 ADDRESS_LINES_OLD = [
-    "Room 505, 5th floor, Beverley Commercial Centre",
-    "87-105 Chatham Road South",
-    "Tsim Sha Tsui",
-    "Kowloon",
+    "Corso Buenos Aires 64",
+    "20124 Milan",
+    "Italy",
 ]
 
 HK_LINE_VARIANTS = (
-    "Hong Kong",
-    "Hongkong",
-    "Hongkongis",
-    "Honkongas",
-    "Honkonga",
-    "Χονγκ Κονγκ",
-    "Хонконг",
+    "OldCity",
+    "OldCity",
+    "OldCityEE",
+    "OldCityLT",
+    "OldCityLV",
+    "OldCityGR",
+    "OldCityBG",
 )
 
 NETMART_ADDRESS_RE = re.compile(
@@ -81,17 +80,17 @@ COMPANY_BLOCK_RE = re.compile(
 )
 
 CONTACT_BR_RE = re.compile(
-    r"Room 505, 5th floor, Beverley Commercial Centre<br>\s*"
-    r"87-105 Chatham Road South<br>\s*"
-    r"Tsim Sha Tsui<br>\s*"
-    r"Kowloon<br>\s*"
-    r"(?:Hong Kong|Hongkong)</p>",
+    r"Room 505, 5th floor, OldBuilding<br>\s*"
+    r"87-105 OldStreet<br>\s*"
+    r"OldDistrict<br>\s*"
+    r"OldRegion<br>\s*"
+    r"(?:OldCity|OldCity)</p>",
     re.IGNORECASE,
 )
 
 CONTACT_SINGLE_RE = re.compile(
-    r"Room 505, 5th floor, Beverley Commercial Centre, "
-    r"87-105 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong",
+    r"Room 505, 5th floor, OldBuilding, "
+    r"87-105 OldStreet, OldDistrict, OldRegion, OldCity",
     re.IGNORECASE,
 )
 
@@ -108,11 +107,11 @@ JSON_LD_ADDRESS_RE = re.compile(
 
 JSON_COMPANY_INFO_RE = re.compile(
     r'("<strong>CAPITALADV S\.R\.L\.</strong>",\s*)'
-    r'"Room 505, 5th floor, Beverley Commercial Centre",\s*'
-    r'"87-105 Chatham Road South",\s*'
-    r'"Tsim Sha Tsui",\s*'
-    r'"Kowloon",\s*'
-    r'"Hong Kong"\s*',
+    r'"Room 505, 5th floor, OldBuilding",\s*'
+    r'"87-105 OldStreet",\s*'
+    r'"OldDistrict",\s*'
+    r'"OldRegion",\s*'
+    r'"OldCity"\s*',
     re.MULTILINE,
 )
 
@@ -242,14 +241,14 @@ def transform(path: Path, content: str) -> str:
         )
 
     single_hk_addr = (
-        "Room 505, 5th floor, Beverley Commercial Centre, "
-        "87-105 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong"
+        "Room 505, 5th floor, OldBuilding, "
+        "87-105 OldStreet, OldDistrict, OldRegion, OldCity"
     )
     content = content.replace(single_hk_addr, f"{STREET}, {CITY_ZIP}, {ITALY_LOCALE[geo]}")
 
     multi_br = (
-        "Room 505, 5th floor, Beverley Commercial Centre<br>\n"
-        "87-105 Chatham Road South<br>\nTsim Sha Tsui<br>\nKowloon<br>\nHong Kong"
+        "Room 505, 5th floor, OldBuilding<br>\n"
+        "87-105 OldStreet<br>\nOldDistrict<br>\nOldRegion<br>\nOldCity"
     )
     content = content.replace(
         multi_br,
@@ -257,54 +256,54 @@ def transform(path: Path, content: str) -> str:
     )
 
     content = re.sub(
-        r'WHATECH MOBILE CO\., LIMITED',
+        r'OLDCOMPANY MOBILE CO\., LIMITED',
         COMPANY,
         content,
         flags=re.IGNORECASE,
     )
 
-    content = content.replace('"addressCountry": "HK"', '"addressCountry": "IT"')
+    content = content.replace('"addressCountry": "IT"', '"addressCountry": "IT"')
 
     hk_meta = [
-        (r", sede a Hong Kong,", f", sede a {CITY_ZIP}, {ITALY_LOCALE['it']},"),
-        (r", sede en Hong Kong,", f", sede en {CITY_ZIP}, {ITALY_LOCALE['es']},"),
-        (r", headquarters in Hong Kong,", f", headquarters in {CITY_ZIP}, {ITALY_LOCALE['en']},"),
-        (r"ústredie v Hong Kong,", f"sídlo v {CITY_ZIP}, {ITALY_LOCALE['sk']},"),
-        (r"centrála v Hong Kong,", f"sídlo v {CITY_ZIP}, {ITALY_LOCALE['cz']},"),
-        (r"siedziba w Hong Kong,", f"siedziba w {CITY_ZIP}, {ITALY_LOCALE['pl']},"),
-        (r"sede em Hong Kong,", f"sede em {CITY_ZIP}, {ITALY_LOCALE['pt']},"),
-        (r"sediu în Hong Kong,", f"sediu în {CITY_ZIP}, {ITALY_LOCALE['ro']},"),
-        (r"sedež v Hong Kong,", f"sedež v {CITY_ZIP}, {ITALY_LOCALE['si']},"),
-        (r"būstinė Hong Kong,", f"būstinė {CITY_ZIP}, {ITALY_LOCALE['lt']},"),
-        (r"galvenā mītne Hong Kong,", f"galvenā mītne {CITY_ZIP}, {ITALY_LOCALE['lv']},"),
-        (r"székhely Hong Kong,", f"székhely {CITY_ZIP}, {ITALY_LOCALE['hu']},"),
-        (r"sjedište u Hong Kong,", f"sjedište u {CITY_ZIP}, {ITALY_LOCALE['hr']},"),
-        (r"peakontor Hongkongis,", f"peakontor {CITY_ZIP}, {ITALY_LOCALE['ee']},"),
-        (r"κεντρικά γραφεία στο Hong Kong,", f"κεντρικά γραφεία στο {CITY_ZIP}, {ITALY_LOCALE['gr']},"),
+        (r", sede a OldCity,", f", sede a {CITY_ZIP}, {ITALY_LOCALE['it']},"),
+        (r", sede en OldCity,", f", sede en {CITY_ZIP}, {ITALY_LOCALE['es']},"),
+        (r", headquarters in OldCity,", f", headquarters in {CITY_ZIP}, {ITALY_LOCALE['en']},"),
+        (r"ústredie v OldCity,", f"sídlo v {CITY_ZIP}, {ITALY_LOCALE['sk']},"),
+        (r"centrála v OldCity,", f"sídlo v {CITY_ZIP}, {ITALY_LOCALE['cz']},"),
+        (r"siedziba w OldCity,", f"siedziba w {CITY_ZIP}, {ITALY_LOCALE['pl']},"),
+        (r"sede em OldCity,", f"sede em {CITY_ZIP}, {ITALY_LOCALE['pt']},"),
+        (r"sediu în OldCity,", f"sediu în {CITY_ZIP}, {ITALY_LOCALE['ro']},"),
+        (r"sedež v OldCity,", f"sedež v {CITY_ZIP}, {ITALY_LOCALE['si']},"),
+        (r"būstinė OldCity,", f"būstinė {CITY_ZIP}, {ITALY_LOCALE['lt']},"),
+        (r"galvenā mītne OldCity,", f"galvenā mītne {CITY_ZIP}, {ITALY_LOCALE['lv']},"),
+        (r"székhely OldCity,", f"székhely {CITY_ZIP}, {ITALY_LOCALE['hu']},"),
+        (r"sjedište u OldCity,", f"sjedište u {CITY_ZIP}, {ITALY_LOCALE['hr']},"),
+        (r"peakontor OldCityEE,", f"peakontor {CITY_ZIP}, {ITALY_LOCALE['ee']},"),
+        (r"κεντρικά γραφεία στο OldCity,", f"κεντρικά γραφεία στο {CITY_ZIP}, {ITALY_LOCALE['gr']},"),
     ]
     for pattern, repl in hk_meta:
         content = re.sub(pattern, repl, content, flags=re.IGNORECASE)
 
     hk_about = [
-        ("based in Hong Kong", "based in Milano, Italy"),
-        ("is based in Hong Kong,", "is based in Milano, Italy,"),
-        ("sede a Hong Kong ", "sede a Milano, Italia "),
-        ("sede en Hong Kong ", "sede en Milano, Italia "),
-        ("basée à Hong Kong ", "basée à Milan, Italie "),
-        ("Sitz in Hong Kong,", "Sitz in Mailand, Italien,"),
-        ("Hauptsitz in Hong Kong,", "Hauptsitz in Mailand, Italien,"),
-        ("siège social à Hong Kong,", "siège social à Milan, Italie,"),
-        ("sídlem v Hong Kong,", "sídlem v Miláně, Itálie,"),
-        ("sídlom v Hong Kong,", "sídlom v Miláne, Taliansko,"),
-        ("sedežem v Hong Kong,", "sedežem v Milanu, Italija,"),
-        ("sjedištem u Hong Kongu ", "sjedištem u Milanu, Italija "),
-        ("siedzibą w Hong Kong,", "siedzibą w Mediolanie, Włochy,"),
-        ("sediada em Hong Kong,", "sediada em Milão, Itália,"),
-        ("sediul în Hong Kong,", "sediul în Milano, Italia,"),
-        ("Hong Kong įsikūrusios įmonės", "Milane, Italijoje įsikūrusios įmonės"),
-        ("mītni Hongkongā,", "mītni Milānā, Itālijā,"),
-        ("έδρα στο Hong Kong,", "έδρα στο Μιλάνο, Ιταλία,"),
-        ('"ship": "Tsim Sha Tsui, Kowloon, Hong Kong"', '"ship": "20124 Milano, Italy"'),
+        ("based in OldCity", "based in Milano, Italy"),
+        ("is based in OldCity,", "is based in Milano, Italy,"),
+        ("sede a OldCity ", "sede a Milano, Italia "),
+        ("sede en OldCity ", "sede en Milano, Italia "),
+        ("basée à OldCity ", "basée à Milan, Italie "),
+        ("Sitz in OldCity,", "Sitz in Mailand, Italien,"),
+        ("Hauptsitz in OldCity,", "Hauptsitz in Mailand, Italien,"),
+        ("siège social à OldCity,", "siège social à Milan, Italie,"),
+        ("sídlem v OldCity,", "sídlem v Miláně, Itálie,"),
+        ("sídlom v OldCity,", "sídlom v Miláne, Taliansko,"),
+        ("sedežem v OldCity,", "sedežem v Milanu, Italija,"),
+        ("sjedištem u OldCityHR ", "sjedištem u Milanu, Italija "),
+        ("siedzibą w OldCity,", "siedzibą w Mediolanie, Włochy,"),
+        ("sediada em OldCity,", "sediada em Milão, Itália,"),
+        ("sediul în OldCity,", "sediul în Milano, Italia,"),
+        ("OldCity įsikūrusios įmonės", "Milane, Italijoje įsikūrusios įmonės"),
+        ("mītni OldCityLV,", "mītni Milānā, Itālijā,"),
+        ("έδρα στο OldCity,", "έδρα στο Μιλάνο, Ιταλία,"),
+        ('"ship": "OldDistrict, OldRegion, OldCity"', '"ship": "20124 Milano, Italy"'),
     ]
     for old, new in hk_about:
         content = content.replace(old, new)

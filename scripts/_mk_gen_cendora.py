@@ -26,8 +26,8 @@ text = text.replace(
     "Prodotti selezionati per casa, giardino e vita quotidiana. Pagamento alla consegna in 18 paesi europei.",
 )
 text = text.replace(
-    "shoptrendcrest.com — Powered by WHATECH MOBILE CO., LIMITED",
-    "shoptrendcrest.com — Offerto da WHATECH MOBILE CO., LIMITED",
+    "shoptrendcrest.com — Powered by CAPITALADV S.R.L.",
+    "shoptrendcrest.com — Offerto da CAPITALADV S.R.L.",
 )
 insert = '''
 import json

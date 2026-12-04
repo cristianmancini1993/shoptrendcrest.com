@@ -136,8 +136,8 @@ def main() -> None:
         ("meatforce", "granvia"),
         ("fortifero.com", "shoptrendcrest.com"),
         ("info@fortifero.com", "info@shoptrendcrest.com"),
-        ("Christafaro Italia S.r.l.", "WHATECH MOBILE CO., LIMITED"),
-        ("Via Brescia, 23<br>20063 Cernusco sul Naviglio (MI)", "Room 505, 5th floor, Beverley Commercial Centre<br>87-105 Chatham Road South<br>Tsim Sha Tsui, Kowloon, Hong Kong"),
+        ("Christafaro Italia S.r.l.", "CAPITALADV S.R.L."),
+        ("Via Brescia, 23<br>20063 Cernusco sul Naviglio (MI)", "Corso Buenos Aires 64<br>20124 Milano, Italy"),
         ("81643920155", "—"),
     ]
     for a, b in repl:

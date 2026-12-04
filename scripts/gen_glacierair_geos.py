@@ -361,18 +361,16 @@ window.SITE_CONFIG = {{
       <div>
         <h4 class="site-footer__heading">{contacts}</h4>
         <ul class="site-footer__list">
-          <li><strong>WHATECH MOBILE CO., LIMITED</strong></li>
-                    <li>Room 505, 5th floor, Beverley Commercial Centre</li>
-          <li>87-105 Chatham Road South</li>
-          <li>Tsim Sha Tsui</li>
-          <li>Kowloon</li>
-          <li>Hong Kong</li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+                    <li>Corso Buenos Aires 64</li>
+                    <li>20124 Milan</li>
+                    <li>Italy</li>
           <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>WHATECH MOBILE CO., LIMITED</strong> — {rights}
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {rights}
       <a href="/">shoptrendcrest.com</a>
     </div>
   </div>

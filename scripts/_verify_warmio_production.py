@@ -46,7 +46,7 @@ LOCALE_MARKERS: dict[str, list[str]] = {
 FOOTER_BAD = (
     "About us</a>",
     "All rights reserved",
-    "Powered by WHATECH MOBILE CO., LIMITED</p>",
+    "Powered by CAPITALADV S.R.L.</p>",
     'site-footer__heading">Information</h4>',
 )
 

@@ -245,16 +245,16 @@ def apply_footer(html: str, tr: dict, geo: str) -> str:
     )
     powered_top = tr.get(
         "footer_powered_top",
-        "shoptrendcrest.com — Offerto da WHATECH MOBILE CO., LIMITED",
+        "shoptrendcrest.com — Offerto da CAPITALADV S.R.L.",
     )
     html = html.replace(
-        "shoptrendcrest.com — Offerto da WHATECH MOBILE CO., LIMITED</p>",
+        "shoptrendcrest.com — Offerto da CAPITALADV S.R.L.</p>",
         f"{powered_top}</p>",
         1,
     )
     powered_bottom = tr.get(
         "footer_powered_bottom",
-        f"shoptrendcrest.com — Offerto da WHATECH MOBILE CO., LIMITED. {tr.get('rights', 'All rights reserved')}.",
+        f"shoptrendcrest.com — Offerto da CAPITALADV S.R.L. {tr.get('rights', 'All rights reserved')}.",
     )
     html = re.sub(
         r'<div class="site-footer__bottom">© <span data-year>\d+</span> [^<]+</div>',

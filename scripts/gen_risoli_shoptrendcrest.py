@@ -50,7 +50,7 @@ FOOTER_LP = """<footer class="site-footer">
       <p class="site-footer__company-line">20124 Milano</p>
       <p class="site-footer__company-line">Italy</p>
     </div>
-    <div class="site-footer__bottom">© <span data-year>2026</span> shoptrendcrest.com — Offerto da CAPITALADV S.R.L.. Tutti i diritti riservati.</div>
+    <div class="site-footer__bottom">© <span data-year>2026</span> shoptrendcrest.com — Offerto da CAPITALADV S.R.L. Tutti i diritti riservati.</div>
   </div>
 </footer>
 

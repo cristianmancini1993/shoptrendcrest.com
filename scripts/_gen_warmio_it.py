@@ -30,7 +30,7 @@ WARMIO_FOOTER = """<footer class="site-footer">
         <h4 class="site-footer__heading">Contatti</h4>
         <ul class="site-footer__list">
           <li><strong>GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED</strong></li>
-          <li>RM 01, 15/F, GOLDSLAND BUILDING, 22–26 MINDEN AVENUE, TSIM SHA TSUI, KOWLOON, HONG KONG</li>
+          <li>RM 01, 15/F, GOLDSLAND BUILDING, 22–26 MINDEN AVENUE, OLDDISTRICT, OLDREGION, OLDCITY</li>
           <li><a href="mailto:info@warmio.com">info@warmio.com</a></li>
         </ul>
       </div>

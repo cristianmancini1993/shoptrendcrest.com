@@ -175,7 +175,7 @@ IT_REF_STRINGS: dict[str, str | list[str] | tuple[str, ...]] = {
   "cookie": "Cookie Policy",
   "ship": "Politica di spedizione",
   "refund": "Politica di reso",
-  "footer_rights": "shoptrendcrest.com — Offerto da CAPITALADV S.R.L.. Tutti i diritti riservati.",
+  "footer_rights": "shoptrendcrest.com — Offerto da CAPITALADV S.R.L. Tutti i diritti riservati.",
   # — thank-you —
   "ty_title": "Ordine ricevuto | Attendi la chiamata di conferma | LINVO™",
   "ty_desc": "La richiesta LINVO™ è arrivata. Manca un ultimo passo: rispondere alla chiamata del nostro operatore per confermare i dati.",
