@@ -60,6 +60,6 @@ def build_forms(notes: dict[str, str]) -> dict[str, str]:
         fields = tm_order_fields_html(geo_from_rel(rel))
         btn = SUBMIT_LABELS[rel]
         geo, slug = rel.split("/", 1)
-        ty = f"https://gadgetshifthub.com/{geo}/{slug}/thank-you.html"
+        ty = f"https://shoptrendcrest.com/{geo}/{slug}/thank-you.html"
         out[rel] = _form(fields, meta["offer"], meta["lp"], ty, meta["key"], btn, notes[rel])
     return out

@@ -4,9 +4,9 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-COMPANY = "Northstar Digital Growth LLC"
-EMAIL = "info@homeshopspot.com"
-ADDRESS = "32 N Gould St., Sheridan, WY 82801, Statele Unite"
+COMPANY = "CAPITALADV S.R.L."
+EMAIL = "info@shoptrendcrest.com"
+ADDRESS = "32 N OldStreet., Milano, WY 00000, Statele Unite"
 
 GTAG = """<!-- Meta Pixel Code -->
 <script>
@@ -509,7 +509,7 @@ def render_footer(geo, loc):
     )
     return f"""<footer class="site-footer"><div class="container">
 <div class="site-footer__grid">
-<div><a class="site-logo" href="/"><span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span></a></div>
+<div><a class="site-logo" href="/"><span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span></a></div>
 <div><h4 class="site-footer__heading">{loc["footer_info"]}</h4><ul class="site-footer__list">
 {links}
 </ul></div>
@@ -519,7 +519,7 @@ def render_footer(geo, loc):
 <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>{COMPANY}</strong> — All rights reserved. <a href="/">homeshopspot.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>{COMPANY}</strong> — All rights reserved. <a href="/">shoptrendcrest.com</a></div>
 </div></footer>"""
 
 
@@ -528,13 +528,13 @@ def render_page(geo, loc):
     if compact:
         meta_block = f"""<meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>{loc["title"]} | homeshopspot.com</title>
+<title>{loc["title"]} | shoptrendcrest.com</title>
 <meta content="{loc["description"]}" name="description"/>
 <meta content="{EMAIL}" name="contact"/>"""
     else:
         meta_block = f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{loc["title"]} | homeshopspot.com</title>
+<title>{loc["title"]} | shoptrendcrest.com</title>
 <meta name="description" content="{loc["description"]}">
 <meta name="contact" content="{EMAIL}">"""
 
@@ -572,7 +572,7 @@ def render_page(geo, loc):
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
-<a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span></a>
+<a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span></a>
 <nav class="site-header__nav"><a href="/">{loc["nav_home"]}</a></nav>
 </div></header>
 {render_body(loc)}

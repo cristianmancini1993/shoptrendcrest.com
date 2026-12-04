@@ -80,7 +80,7 @@ def fmt_price(amount: float, currency: str) -> str:
 
 
 def base_url(offer: dict) -> str:
-    return f"https://gadgetshifthub.com/{offer['geo']}/{slug_for(offer)}/"
+    return f"https://shoptrendcrest.com/{offer['geo']}/{slug_for(offer)}/"
 
 
 def ty_url(offer: dict) -> str:
@@ -127,11 +127,11 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             c["meta_desc"].replace("{price}", now),
         ),
         (
-            '<link href="https://gadgetshifthub.com/it/flamora/" rel="canonical"/>',
+            '<link href="https://shoptrendcrest.com/it/flamora/" rel="canonical"/>',
             f'<link href="{base}" rel="canonical"/>',
         ),
         (
-            '<meta content="https://gadgetshifthub.com/it/flamora/" property="og:url"/>',
+            '<meta content="https://shoptrendcrest.com/it/flamora/" property="og:url"/>',
             f'<meta content="{base}" property="og:url"/>',
         ),
         ("FLAMORA™ — Camino elettrico con app e telecomando", c["og_title"]),
@@ -148,7 +148,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ("  FORM_OFFER: '2635',", f"  FORM_OFFER: '{oid}',"),
         ("  FORM_LP: '2662',", f"  FORM_LP: '{lp}',"),
         (
-            "  THANKYOU_URL: 'https://gadgetshifthub.com/it/flamora/thank-you.html',",
+            "  THANKYOU_URL: 'https://shoptrendcrest.com/it/flamora/thank-you.html',",
             f"  THANKYOU_URL: '{ty}',",
         ),
         ("Usiamo cookie tecnici e di terze parti per migliorare la tua esperienza e per analisi.", c["cookie_text"]),
@@ -212,7 +212,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ('<input name="offer" type="hidden" value="2635"/>', f'<input name="offer" type="hidden" value="{oid}"/>'),
         ('<input name="lp" type="hidden" value="2662">', f'<input name="lp" type="hidden" value="{lp}">'),
         (
-            'value="https://gadgetshifthub.com/it/flamora/thank-you.html"',
+            'value="https://shoptrendcrest.com/it/flamora/thank-you.html"',
             f'value="{ty}"',
         ),
         ("Invia ordine", c["btn_submit"]),
@@ -306,7 +306,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ("<p>Sì, paghi 96 € in contanti al corriere quando ritiri il pacco.</p>", f"<p>{faq2_a}</p>"),
         ("<span>Come ottengo assistenza?</span>", f"<span>{c['faq3_q']}</span>"),
         (
-            "<p>Usa il form oppure scrivi a info@gadgetshifthub.com: un operatore ti risponde su prodotto e offerta.</p>",
+            "<p>Usa il form oppure scrivi a info@shoptrendcrest.com: un operatore ti risponde su prodotto e offerta.</p>",
             f"<p>{c['faq3_a']}</p>",
         ),
         ("<span>Come vengono trattati i miei dati?</span>", f"<span>{c['faq4_q']}</span>"),
@@ -316,7 +316,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ),
         ("<span>Posso restituire il prodotto?</span>", f"<span>{c['faq5_q']}</span>"),
         (
-            "<p>Vale la policy resi pubblicata su gadgetshifthub.com, con tempi e condizioni indicati lì.</p>",
+            "<p>Vale la policy resi pubblicata su shoptrendcrest.com, con tempi e condizioni indicati lì.</p>",
             f"<p>{c['faq5_a']}</p>",
         ),
         ("Soluzioni per la casa, spedizione veloce e pagamento in contrassegno.", c["footer_blurb"]),
@@ -351,7 +351,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ('content="2635"', f'content="{oid}"'),
         ("Ordine ricevuto — Attendi la chiamata di conferma | FLAMORA™", c["ty_title"]),
         ("Il tuo ordine FLAMORA™ è stato ricevuto. Resta solo un passaggio: rispondere alla chiamata del nostro operatore per confermare i dati.", c["ty_meta"]),
-        ("https://gadgetshifthub.com/it/flamora/thank-you.html", ty),
+        ("https://shoptrendcrest.com/it/flamora/thank-you.html", ty),
         ("  GEO: 'it',", f"  GEO: '{geo}',"),
         ("  PRODUCT_SLUG: 'flamora',", f"  PRODUCT_SLUG: '{slug}',"),
         ("  CURRENCY: 'EUR',", f"  CURRENCY: '{cur}',"),
@@ -365,7 +365,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             "Perfetto — il tuo ordine è in lavorazione. Per completarlo e avviare la spedizione manca solo <strong>la conferma telefonica</strong>.",
             c["ty_sub"],
         ),
-        ('alt="Il team gadgetshifthub al lavoro: call center e logistica COD"', f'alt="{c["ty_img_alt"]}"'),
+        ('alt="Il team shoptrendcrest al lavoro: call center e logistica COD"', f'alt="{c["ty_img_alt"]}"'),
         ("👇 Cosa fare adesso", c["ty_act_eye"]),
         ("📞 Rispondi alla chiamata di conferma", c["ty_act_title"]),
         (

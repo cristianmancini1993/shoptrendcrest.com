@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 PATCH_DIR = ROOT / "patches"
-HUB_PACK = ROOT.parents[2] / "hubaurashop.com" / "scripts" / "granvello_i18n" / "pack_data"
+HUB_PACK = ROOT.parents[2] / "shoptrendcrest.com" / "scripts" / "granvello_i18n" / "pack_data"
 
 import importlib.util
 
@@ -280,7 +280,7 @@ def adapt_from_granvello(k: str, v: str, geo: str) -> str:
         .replace("12 kusov", "9 kusov")
         .replace("12 elementów", "9 elementów")
         .replace("12 części", "9 części")
-        .replace("hubaurashop", "shoptrendcrest")
+        .replace("shoptrendcrest", "shoptrendcrest")
         .replace("GRANVELLO™-Bestellung", "VELLATO™-Anfrage")
         .replace("GRANVELLO™-Bestellung", "VELLATO™")
     )

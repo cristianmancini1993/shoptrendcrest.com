@@ -120,7 +120,7 @@ PACKS["hu"] = {
     "ty_nh": "📋 Mi történik ezután",
     "ty_s": ["Vegye fel a hívást és <strong>erősítse meg az adatokat</strong>", "Feladás <strong>24–48 órán</strong> belül", "Házhozszállítás és <strong>utánvét</strong>"],
     "ty_b": ("🔒 Utánvétes fizetés", "🛡️ 24 hónap garancia", "🔐 SSL védelem"),
-    "ty_alt": "A homeshopspot csapat — call center és utánvét",
+    "ty_alt": "A shoptrendcrest csapat — call center és utánvét",
 }
 
 PACKS["sk"] = {
@@ -242,7 +242,7 @@ PACKS["sk"] = {
     "ty_nh": "📋 Čo bude ďalej",
     "ty_s": ["Prijmite hovor a <strong>potvrďte údaje</strong>", "Odoslanie do <strong>24–48 hodín</strong>", "Doručenie a <strong>platba na dobierku</strong>"],
     "ty_b": ("🔒 Platba na dobierku", "🛡️ Záruka 24 mesiacov", "🔐 Ochrana SSL"),
-    "ty_alt": "Tím homeshopspot — call centrum a dobierka",
+    "ty_alt": "Tím shoptrendcrest — call centrum a dobierka",
 }
 
 PACKS["pl"] = {
@@ -364,7 +364,7 @@ PACKS["pl"] = {
     "ty_nh": "📋 Co dalej",
     "ty_s": ["Odbierz telefon i <strong>potwierdź dane</strong>", "Wysyłka w ciągu <strong>24–48 godzin</strong>", "Dostawa i <strong>płatność za pobraniem</strong>"],
     "ty_b": ("🔒 Płatność za pobraniem", "🛡️ Gwarancja 24 miesiące", "🔐 Ochrona SSL"),
-    "ty_alt": "Zespół homeshopspot — call center i pobranie",
+    "ty_alt": "Zespół shoptrendcrest — call center i pobranie",
 }
 
 PACKS["de"] = {
@@ -486,5 +486,5 @@ PACKS["de"] = {
     "ty_nh": "📋 Was als Nächstes passiert",
     "ty_s": ["Anruf entgegennehmen und <strong>Daten bestätigen</strong>", "Versand innerhalb von <strong>24–48 Stunden</strong>", "Lieferung und <strong>Zahlung per Nachnahme</strong>"],
     "ty_b": ("🔒 Zahlung per Nachnahme", "🛡️ 24 Monate Garantie", "🔐 SSL-Schutz"),
-    "ty_alt": "Das homeshopspot-Team — Callcenter und Nachnahme",
+    "ty_alt": "Das shoptrendcrest-Team — Callcenter und Nachnahme",
 }

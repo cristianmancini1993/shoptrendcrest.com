@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build LEAFORA IT landing from shopterva LEAFEX clone."""
+"""Build LEAFORA IT landing from shoptrendcrest LEAFEX clone."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -14,9 +14,9 @@ def brand(html: str) -> str:
     html = html.replace("leafex-1650", "leafora")
     html = html.replace("PRODUCT_SLUG: 'leafex-1650'", "PRODUCT_SLUG: 'leafora'")
     html = html.replace("/assets/img/products/leafex/", "/assets/img/products/leafora/")
-    html = html.replace("shopterva.com", "shoptrendcrest.com")
-    html = html.replace("info@shopterva.com", "info@shoptrendcrest.com")
-    html = html.replace("shopterva", "shoptrendcrest")
+    html = html.replace("shoptrendcrest.com", "shoptrendcrest.com")
+    html = html.replace("info@shoptrendcrest.com", "info@shoptrendcrest.com")
+    html = html.replace("shoptrendcrest", "shoptrendcrest")
     html = html.replace("AW-18420045673", "AW-18510622150")
     html = html.replace(
         "https://gadgetvistapro.com/wp-content/uploads/2026/07/reviewer-2.webp",

@@ -56,7 +56,7 @@ def build_form(rel: str) -> str:
     c = _load_locale(lang)
     geo = rel.split("/")[0]
     oid = meta["offer"]
-    ty = f"https://gadgetshifthub.com/{geo}/auren-{oid}/thank-you.html"
+    ty = f"https://shoptrendcrest.com/{geo}/auren-{oid}/thank-you.html"
     btn = SUBMIT_LABELS[rel]
     note = c["form_note"]
 

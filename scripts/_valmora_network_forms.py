@@ -57,7 +57,7 @@ FORM_NOTES: dict[str, str] = {
 def _build_form(rel: str) -> str:
     meta = FORM_META[rel]
     fields = tm_order_fields_html(geo_from_rel(rel))
-    ty = f"https://gadgetshifthub.com/{rel}/thank-you.html"
+    ty = f"https://shoptrendcrest.com/{rel}/thank-you.html"
     btn = SUBMIT_LABELS[rel]
     note = FORM_NOTES[rel]
     return f"""<form class="tm-order-form order-form" action="{ACTION}" method="post">

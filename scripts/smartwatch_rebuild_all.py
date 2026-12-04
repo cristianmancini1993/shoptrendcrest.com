@@ -289,7 +289,7 @@ def patch_head(head: str, offer_id: str) -> str:
     )
     head = re.sub(
         r'<link rel="canonical" href="[^"]+">',
-        f'<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">',
+        f'<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">',
         head,
         count=1,
     )
@@ -443,8 +443,8 @@ def build_thank_you(offer_id: str) -> str:
         count=1,
     )
     html = html.replace("Noventis™", "Noventis™").replace("Ultrawatch", "Noventis")
-    ty_alt = TY_HERO_ALTS.get(cfg["body_locale"], "homeshopspot.com — order confirmation")
-    html = re.sub(r'alt="Il team homeshopspot[^"]*"', f'alt="{ty_alt}"', html, count=1)
+    ty_alt = TY_HERO_ALTS.get(cfg["body_locale"], "shoptrendcrest.com — order confirmation")
+    html = re.sub(r'alt="Il team shoptrendcrest[^"]*"', f'alt="{ty_alt}"', html, count=1)
     footer = ui.build_footer(
         geo, ui.footer_tr(cfg["tr"]), page_lang=cfg["lang"]
     )
@@ -483,7 +483,7 @@ def write_index(offer_id: str) -> str:
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{geo}/{slug}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">
 </head>
 <body>
 <p><a href="/{geo}/{slug}/landing.html">Noventis™</a></p>

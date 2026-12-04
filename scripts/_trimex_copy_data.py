@@ -47,7 +47,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Ihre Bestellung wurde erfolgreich registriert!',
         'ty_sub': 'Perfekt — Ihre Bestellung wird bearbeitet. Zum Abschluss und Versandstart fehlt nur noch die '
                   '<strong>telefonische Bestätigung</strong>.',
-        'ty_alt': 'gadgetshifthub-Team bei der Arbeit: Callcenter und COD-Logistik',
+        'ty_alt': 'shoptrendcrest-Team bei der Arbeit: Callcenter und COD-Logistik',
         'ty_eyebrow': '👇 Was Sie jetzt tun sollten',
         'ty_action_title': '📞 Nehmen Sie den Bestätigungsanruf an',
         'ty_action_body': 'Ein Operator ruft Sie <strong>in den nächsten Stunden</strong> an, um Ihre Bestellung und '
@@ -224,7 +224,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Twoje zamówienie zostało pomyślnie zarejestrowane!',
         'ty_sub': 'Świetnie — Twoje zamówienie jest w realizacji. Aby je zakończyć i rozpocząć wysyłkę, brakuje tylko '
                   '<strong>potwierdzenia telefonicznego</strong>.',
-        'ty_alt': 'Zespół gadgetshifthub w pracy: call center i logistyka COD',
+        'ty_alt': 'Zespół shoptrendcrest w pracy: call center i logistyka COD',
         'ty_eyebrow': '👇 Co zrobić teraz',
         'ty_action_title': '📞 Odbierz telefon potwierdzający',
         'ty_action_body': 'Operator zadzwoni <strong>w ciągu najbliższych godzin</strong>, aby potwierdzić zamówienie '
@@ -395,7 +395,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': '¡Tu pedido se ha registrado correctamente!',
         'ty_sub': 'Perfecto — tu pedido está en proceso. Para completarlo e iniciar el envío solo falta la '
                   '<strong>confirmación telefónica</strong>.',
-        'ty_alt': 'Equipo gadgetshifthub trabajando: call center y logística COD',
+        'ty_alt': 'Equipo shoptrendcrest trabajando: call center y logística COD',
         'ty_eyebrow': '👇 Qué hacer ahora',
         'ty_action_title': '📞 Responde a la llamada de confirmación',
         'ty_action_body': 'Un operador te llamará <strong>en las próximas horas</strong> para confirmar tu pedido y '
@@ -568,7 +568,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'A sua encomenda foi registada com sucesso!',
         'ty_sub': 'Perfeito — a sua encomenda está a ser processada. Para a concluir e iniciar o envio falta apenas a '
                   '<strong>confirmação telefónica</strong>.',
-        'ty_alt': 'Equipa gadgetshifthub a trabalhar: call center e logística COD',
+        'ty_alt': 'Equipa shoptrendcrest a trabalhar: call center e logística COD',
         'ty_eyebrow': '👇 O que deve fazer agora',
         'ty_action_title': '📞 Atenda à chamada de confirmação',
         'ty_action_body': 'Um operador ligará <strong>nas próximas horas</strong> para confirmar a sua encomenda e os '
@@ -740,7 +740,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Comanda ta a fost înregistrată cu succes!',
         'ty_sub': 'Perfect — comanda ta este în procesare. Pentru a o finaliza și a porni expedierea lipsește doar '
                   '<strong>confirmarea telefonică</strong>.',
-        'ty_alt': 'Echipa gadgetshifthub la lucru: call center și logistică COD',
+        'ty_alt': 'Echipa shoptrendcrest la lucru: call center și logistică COD',
         'ty_eyebrow': '👇 Ce trebuie să faci acum',
         'ty_action_title': '📞 Răspunde la apelul de confirmare',
         'ty_action_body': 'Un operator te va suna <strong>în următoarele ore</strong> pentru a confirma comanda și '
@@ -912,7 +912,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '
@@ -1083,7 +1083,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '
@@ -1254,7 +1254,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '
@@ -1426,7 +1426,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Rendelését sikeresen rögzítettük!',
         'ty_sub': 'Tökéletes — rendelése feldolgozás alatt áll. A befejezéshez és a szállítás megkezdéséhez már csak a '
                   '<strong>telefonos megerősítés</strong> hiányzik.',
-        'ty_alt': 'A gadgetshifthub csapata munkában: call center és COD logisztika',
+        'ty_alt': 'A shoptrendcrest csapata munkában: call center és COD logisztika',
         'ty_eyebrow': '👇 Mit tegyen most',
         'ty_action_title': '📞 Válaszoljon a megerősítő hívásra',
         'ty_action_body': 'Operátorunk <strong>a következő órákban</strong> felhívja Önt a rendelés és a szállítási '
@@ -1598,7 +1598,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '
@@ -1770,7 +1770,7 @@ COPY = {'de': {'cookie_text': 'Wir verwenden technische und Drittanbieter-Cookie
         'ty_h1': 'Jūsu pasūtījums ir veiksmīgi reģistrēts!',
         'ty_sub': 'Lieliski — jūsu pasūtījums tiek apstrādāts. Lai to pabeigtu un sāktu piegādi, trūkst tikai '
                   '<strong>telefoniskā apstiprinājuma</strong>.',
-        'ty_alt': 'gadgetshifthub komanda darbā: zvanu centrs un COD loģistika',
+        'ty_alt': 'shoptrendcrest komanda darbā: zvanu centrs un COD loģistika',
         'ty_eyebrow': '👇 Ko darīt tagad',
         'ty_action_title': '📞 Atbildiet uz apstiprinājuma zvanu',
         'ty_action_body': 'Operators jums piezvanīs <strong>tuvāko stundu laikā</strong>, lai apstiprinātu pasūtījumu '

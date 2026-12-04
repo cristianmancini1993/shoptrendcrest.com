@@ -71,7 +71,7 @@ def fmt_price(amount: float, currency: str) -> str:
 
 
 def base_url(offer: dict) -> str:
-    return f"https://gadgetshifthub.com/{offer['geo']}/{slug_for(offer)}/"
+    return f"https://shoptrendcrest.com/{offer['geo']}/{slug_for(offer)}/"
 
 
 def ty_url(offer: dict) -> str:
@@ -121,8 +121,8 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             "  FORM_WEBHOOK: '',",
         ),
         ("  FORM_KEY: '',", "  FORM_KEY: '',"),
-        ("  THANKYOU_URL: 'https://gadgetshifthub.com/it/valmora/thank-you.html',", f"  THANKYOU_URL: '{ty}',"),
-        ("https://gadgetshifthub.com/it/valmora/", base),
+        ("  THANKYOU_URL: 'https://shoptrendcrest.com/it/valmora/thank-you.html',", f"  THANKYOU_URL: '{ty}',"),
+        ("https://shoptrendcrest.com/it/valmora/", base),
         ("Usiamo cookie tecnici e di terze parti per migliorare la tua esperienza e per analisi.", c["cookie_text"]),
         ("COOKIE_ACCEPT: 'Accetta',", f"COOKIE_ACCEPT: '{c['cookie_accept']}',"),
         ("COOKIE_LEARN: 'Scopri di più'", f"COOKIE_LEARN: '{c['cookie_learn']}'"),
@@ -279,7 +279,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
 
     return [
         ('lang="it"', f'lang="{offer["lang"]}"'),
-        ("https://gadgetshifthub.com/it/valmora/thank-you.html", ty),
+        ("https://shoptrendcrest.com/it/valmora/thank-you.html", ty),
         ("Ordine ricevuto — Attendi la chiamata di conferma | VALMORA™", c["ty_title"]),
         (
             "Il tuo ordine VALMORA™ è stato ricevuto. Resta solo un passaggio: rispondere alla chiamata del nostro operatore per confermare i dati.",
@@ -298,7 +298,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             "Perfetto — il tuo ordine è in lavorazione. Per completarlo e avviare la spedizione manca solo <strong>la conferma telefonica</strong>.",
             c["ty_sub"],
         ),
-        ("Il team gadgetshifthub al lavoro: call center e logistica COD", c["ty_alt"]),
+        ("Il team shoptrendcrest al lavoro: call center e logistica COD", c["ty_alt"]),
         ("👇 Cosa fare adesso", c["ty_eyebrow"]),
         ("📞 Rispondi alla chiamata di conferma", c["ty_action_title"]),
         (

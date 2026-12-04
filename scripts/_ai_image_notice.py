@@ -127,8 +127,8 @@ def footer_blurb_column_html(blurb: str, lang: str, *, show_ai_notice: bool) -> 
     """First grid column: logo + blurb + optional AI image notice."""
     notice = f"\n        {ai_image_notice_html(lang)}" if show_ai_notice else ""
     return f"""      <div>
-        <a href="/" class="site-logo" aria-label="homeshopspot.com home">
-          <span class="site-logo__text"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span>
+        <a href="/" class="site-logo" aria-label="shoptrendcrest.com home">
+          <span class="site-logo__text"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span>
         </a>
         <p class="site-footer__blurb">{blurb}</p>{notice}
       </div>"""

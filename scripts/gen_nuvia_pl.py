@@ -53,8 +53,8 @@ def main() -> None:
         f"was={mod.fmt_price(mod.was_price(OFFER['price']), OFFER['currency'])}  "
         f"offer=#{OFFER['offer_id']}"
     )
-    print("https://gadgetshifthub.com/pl/nuvia/")
-    print("https://gadgetshifthub.com/pl/nuvia/thank-you.html")
+    print("https://shoptrendcrest.com/pl/nuvia/")
+    print("https://shoptrendcrest.com/pl/nuvia/thank-you.html")
 
 
 if __name__ == "__main__":

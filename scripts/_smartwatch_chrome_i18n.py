@@ -409,18 +409,18 @@ _pack(
 
 # Keys that must not be overwritten by shoproomdock chrome bootstrap.
 TY_HERO_ALTS: dict[str, str] = {
-    "hr": "homeshopspot.com — potvrda narudžbe i dostava",
-    "sl": "homeshopspot.com — potrditev naročila in dostava",
-    "pt": "homeshopspot.com — confirmação de encomenda e entrega",
-    "lt": "homeshopspot.com — užsakymo patvirtinimas ir pristatymas",
-    "el": "homeshopspot.com — επιβεβαίωση παραγγελίας και παράδοση",
-    "bg": "homeshopspot.com — потвърждение на поръчка и доставка",
-    "ro": "homeshopspot.com — confirmare comandă și livrare",
-    "es": "homeshopspot.com — confirmación de pedido y entrega",
-    "de": "homeshopspot.com — Bestellbestätigung und Lieferung",
-    "pl": "homeshopspot.com — potwierdzenie zamówienia i dostawa",
-    "cs": "homeshopspot.com — potvrzení objednávky a doručení",
-    "lv": "homeshopspot.com — pasūtījuma apstiprinājums un piegāde",
+    "hr": "shoptrendcrest.com — potvrda narudžbe i dostava",
+    "sl": "shoptrendcrest.com — potrditev naročila in dostava",
+    "pt": "shoptrendcrest.com — confirmação de encomenda e entrega",
+    "lt": "shoptrendcrest.com — užsakymo patvirtinimas ir pristatymas",
+    "el": "shoptrendcrest.com — επιβεβαίωση παραγγελίας και παράδοση",
+    "bg": "shoptrendcrest.com — потвърждение на поръчка и доставка",
+    "ro": "shoptrendcrest.com — confirmare comandă și livrare",
+    "es": "shoptrendcrest.com — confirmación de pedido y entrega",
+    "de": "shoptrendcrest.com — Bestellbestätigung und Lieferung",
+    "pl": "shoptrendcrest.com — potwierdzenie zamówienia i dostawa",
+    "cs": "shoptrendcrest.com — potvrzení objednávky a doručení",
+    "lv": "shoptrendcrest.com — pasūtījuma apstiprinājums un piegāde",
 }
 
 PRESERVE_CHROME_FROM_BASE: tuple[str, ...] = (

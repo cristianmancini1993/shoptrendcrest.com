@@ -35,11 +35,11 @@ ITALY_LOCALE = {
 
 OLD_COMPANIES = (
     "CAPITALADV S.R.L.",
-    "Netmart LLC",
+    "CAPITALADV S.R.L.",
     "Vicequattrostrade Srl",
     "Christafaro Italia S.r.l.",
     "BlueVision Interactive Limited",
-    "Northstar Digital Growth LLC",
+    "CAPITALADV S.R.L.",
 )
 
 ADDRESS_LINES_OLD = [
@@ -58,9 +58,9 @@ HK_LINE_VARIANTS = (
     "OldCityBG",
 )
 
-NETMART_ADDRESS_RE = re.compile(
-    r"County of Sussex 16192 Coastal Hwy<br\s*/?>\s*"
-    r"Lewes, DE 19958-3608,\s*[^<]+",
+OLDCO2_ADDRESS_RE = re.compile(
+    r"OldCounty 16192 Corso Buenos Aires<br\s*/?>\s*"
+    r"Milano, DE 00000,\s*[^<]+",
     re.IGNORECASE,
 )
 
@@ -115,15 +115,15 @@ JSON_COMPANY_INFO_RE = re.compile(
     re.MULTILINE,
 )
 
-NETMART_LI_RE = re.compile(
-    r"<li>County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, [^<]+</li>",
+OLDCO2_LI_RE = re.compile(
+    r"<li>OldCounty 16192 Corso Buenos Aires, Milano, DE 00000, [^<]+</li>",
     re.IGNORECASE,
 )
 
 GSH_COMPANY_P_RE = re.compile(
     r'(<div class="site-footer__company">\s*<p><strong>CAPITALADV S\.R\.L\.</strong><br>\s*)'
-    r"County of Sussex 16192 Coastal Hwy<br>\s*"
-    r"Lewes, DE 19958-3608<br>\s*"
+    r"OldCounty 16192 Corso Buenos Aires<br>\s*"
+    r"Milano, DE 00000<br>\s*"
     r"[^<]+"
     r"(</p>\s*</div>)",
     re.IGNORECASE | re.DOTALL,
@@ -182,7 +182,7 @@ def transform(path: Path, content: str) -> str:
         return m.group(1) + entity_address_html(geo) + m.group(2)
 
     content = ENTITY_ADDRESS_RE.sub(_entity_addr, content)
-    content = NETMART_ADDRESS_RE.sub(entity_address_html(geo), content)
+    content = OLDCO2_ADDRESS_RE.sub(entity_address_html(geo), content)
 
     content = CONTACT_BR_RE.sub(contact_address_html(geo), content)
     content = CONTACT_SINGLE_RE.sub(f"{STREET}, {CITY_ZIP}, {ITALY_LOCALE[geo]}", content)
@@ -198,7 +198,7 @@ def transform(path: Path, content: str) -> str:
         )
 
     content = JSON_COMPANY_INFO_RE.sub(_json_company, content)
-    content = NETMART_LI_RE.sub(
+    content = OLDCO2_LI_RE.sub(
         f"<li>{STREET}, {CITY_ZIP}, {country}</li>",
         content,
     )

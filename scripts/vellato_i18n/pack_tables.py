@@ -9,7 +9,7 @@ from it_source import IT
 
 HUB_PACK = (
     Path(__file__).resolve().parents[3]
-    / "hubaurashop.com"
+    / "shoptrendcrest.com"
     / "scripts"
     / "granvello_i18n"
     / "pack_data"

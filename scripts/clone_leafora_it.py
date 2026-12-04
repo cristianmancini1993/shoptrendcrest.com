@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clone shoptrendcrest IT LEAFORA landing into homeshopspot."""
+"""Clone shoptrendcrest IT LEAFORA landing into shoptrendcrest."""
 
 import re
 import sys
@@ -39,8 +39,8 @@ FOOTER = f"""<footer class="site-footer">
   <div class="container">
     <div class="site-footer__grid">
       <div>
-        <a href="/" class="site-logo" aria-label="homeshopspot.com home">
-          <span class="site-logo__text"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span>
+        <a href="/" class="site-logo" aria-label="shoptrendcrest.com home">
+          <span class="site-logo__text"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span>
         </a>
         <p class="site-footer__blurb">Prodotti utili per la vita quotidiana, consegna in 24–48 ore e pagamento alla consegna.</p>
 {ai_image_notice_html("it")}
@@ -60,15 +60,17 @@ FOOTER = f"""<footer class="site-footer">
       <div>
         <h4 class="site-footer__heading">Contatti</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St., Sheridan, WY 82801, Statele Unite</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — Tutti i diritti riservati.
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — Tutti i diritti riservati.
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>
@@ -77,7 +79,7 @@ FOOTER = f"""<footer class="site-footer">
 
 
 def fetch(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "homeshopspot-clone/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "shoptrendcrest-clone/1.0"})
     with urllib.request.urlopen(req, timeout=120) as resp:
         return resp.read()
 
@@ -111,32 +113,32 @@ def main() -> None:
     )
     if thankyou_src:
         old_ty = thankyou_src.group(1)
-        new_ty = old_ty.replace(SRC, "https://homeshopspot.com").replace(
+        new_ty = old_ty.replace(SRC, "https://shoptrendcrest.com").replace(
             "/thank-you/", "/thank-you.html"
         ).replace("/thank-you", "/thank-you.html")
         if not new_ty.endswith(".html"):
             new_ty = new_ty.rstrip("/") + ".html" if new_ty.endswith("/") else new_ty + ".html"
-        new_ty_url = f"https://homeshopspot.com/{GEO}/{SLUG}/thank-you.html"
+        new_ty_url = f"https://shoptrendcrest.com/{GEO}/{SLUG}/thank-you.html"
         html = html.replace(old_ty, new_ty_url)
     html = re.sub(
-        rf'value="https://homeshopspot\.com/{GEO}/leafora-1650/thank-you/?"',
-        f'value="https://homeshopspot.com/{GEO}/{SLUG}/thank-you.html"',
+        rf'value="https://shoptrendcrest\.com/{GEO}/leafora-1650/thank-you/?"',
+        f'value="https://shoptrendcrest.com/{GEO}/{SLUG}/thank-you.html"',
         html,
     )
 
-    html = html.replace("info@shoptrendcrest.com", "info@homeshopspot.com")
-    html = html.replace("https://shoptrendcrest.com", "https://homeshopspot.com")
+    html = html.replace("info@shoptrendcrest.com", "info@shoptrendcrest.com")
+    html = html.replace("https://shoptrendcrest.com", "https://shoptrendcrest.com")
     html = html.replace(
-        f"https://homeshopspot.com/{GEO}/leafora-1650/",
-        f"https://homeshopspot.com/{GEO}/{SLUG}/landing.html",
+        f"https://shoptrendcrest.com/{GEO}/leafora-1650/",
+        f"https://shoptrendcrest.com/{GEO}/{SLUG}/landing.html",
     )
     html = html.replace(
-        f'<link rel="canonical" href="https://homeshopspot.com/{GEO}/leafora-1650/">',
-        f'<link rel="canonical" href="https://homeshopspot.com/{GEO}/{SLUG}/landing.html">',
+        f'<link rel="canonical" href="https://shoptrendcrest.com/{GEO}/leafora-1650/">',
+        f'<link rel="canonical" href="https://shoptrendcrest.com/{GEO}/{SLUG}/landing.html">',
     )
     html = html.replace(
-        f'href="https://homeshopspot.com/{GEO}/{SLUG}/landing.html"',
-        f'href="https://homeshopspot.com/{GEO}/{SLUG}/landing.html"',
+        f'href="https://shoptrendcrest.com/{GEO}/{SLUG}/landing.html"',
+        f'href="https://shoptrendcrest.com/{GEO}/{SLUG}/landing.html"',
     )
 
     html = re.sub(
@@ -176,7 +178,7 @@ def main() -> None:
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{GEO}/{SLUG}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{GEO}/{SLUG}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{GEO}/{SLUG}/landing.html">
 </head>
 <body>
 <p><a href="/{GEO}/{SLUG}/landing.html">LEAFORA™</a></p>

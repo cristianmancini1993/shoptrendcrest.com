@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clone shoproomdock.com IT Noventis landing into homeshopspot.com."""
+"""Clone shoproomdock.com IT Noventis landing into shoptrendcrest.com."""
 
 import re
 import sys
@@ -38,8 +38,8 @@ FOOTER = f"""<footer class="site-footer">
   <div class="container">
     <div class="site-footer__grid">
       <div>
-        <a href="/" class="site-logo" aria-label="homeshopspot.com home">
-          <span class="site-logo__text"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span>
+        <a href="/" class="site-logo" aria-label="shoptrendcrest.com home">
+          <span class="site-logo__text"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span>
         </a>
         <p class="site-footer__blurb">Prodotti utili per la vita quotidiana, consegna in 24–48 ore e pagamento alla consegna.</p>
 {ai_image_notice_html("it")}
@@ -59,15 +59,17 @@ FOOTER = f"""<footer class="site-footer">
       <div>
         <h4 class="site-footer__heading">Contatti</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St., Sheridan, WY 82801, Statele Unite</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — Tutti i diritti riservati.
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — Tutti i diritti riservati.
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>"""
@@ -76,7 +78,7 @@ TY_FOOTER = f"""<footer class="site-footer"><div class="container">
   <div class="site-footer__grid">
     <div>
       <a href="/" class="site-logo">
-        <span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span>
+        <span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span>
       </a>
 {ai_image_notice_html("it")}
     </div>
@@ -95,18 +97,20 @@ TY_FOOTER = f"""<footer class="site-footer"><div class="container">
     <div>
       <h4 class="site-footer__heading">Contatti</h4>
       <ul class="site-footer__list">
-        <li><strong>Northstar Digital Growth LLC</strong></li>
-        <li>32 N Gould St., Sheridan, WY 82801, Statele Unite</li>
-        <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+        <li><strong>CAPITALADV S.R.L.</strong></li>
+        <li>CORSO BUENOS AIRES 64</li>
+        <li>20124 Milano</li>
+        <li>Italy</li>
+        <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
       </ul>
     </div>
   </div>
-  <div class="site-footer__bottom">© <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — Tutti i diritti riservati. <a href="/">homeshopspot.com</a></div>
+  <div class="site-footer__bottom">© <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — Tutti i diritti riservati. <a href="/">shoptrendcrest.com</a></div>
 </div></footer>"""
 
 
 def fetch(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "homeshopspot-clone/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "shoptrendcrest-clone/1.0"})
     with urllib.request.urlopen(req, timeout=120) as resp:
         return resp.read()
 
@@ -129,28 +133,28 @@ def strip_gtag(html: str) -> str:
     return html
 
 
-def homeshopspotify(html: str) -> str:
-    html = html.replace("shoproomdock.com", "homeshopspot.com")
-    html = html.replace("info@shoproomdock.com", "info@homeshopspot.com")
-    html = html.replace("shoproomdock", "homeshopspot")
-    html = html.replace("The Lead Empire L.L.C-FZ", "Northstar Digital Growth LLC")
+def shoptrendcrestify(html: str) -> str:
+    html = html.replace("shoproomdock.com", "shoptrendcrest.com")
+    html = html.replace("info@shoproomdock.com", "info@shoptrendcrest.com")
+    html = html.replace("shoproomdock", "shoptrendcrest")
+    html = html.replace("The Lead Empire L.L.C-FZ", "CAPITALADV S.R.L.")
     html = html.replace(
         "Meydan Grandstand, 6th floor, Meydan Road, Dubai, Emiratos Árabes Unidos",
-        "32 N Gould St., Sheridan, WY 82801, Statele Unite",
+        "32 N OldStreet., Milano, WY 00000, Statele Unite",
     )
-    ty_url = f"https://homeshopspot.com/{GEO}/{SLUG}/thank-you.html"
+    ty_url = f"https://shoptrendcrest.com/{GEO}/{SLUG}/thank-you.html"
     html = re.sub(
-        r'value="https://homeshopspot\.com/it/noventis/thank-you\.html"',
+        r'value="https://shoptrendcrest\.com/it/noventis/thank-you\.html"',
         f'value="{ty_url}"',
         html,
     )
     html = html.replace(
-        f"https://homeshopspot.com/it/{SLUG}/thank-you.html",
+        f"https://shoptrendcrest.com/it/{SLUG}/thank-you.html",
         ty_url,
     )
     html = re.sub(
-        r'<link rel="canonical" href="https://homeshopspot\.com/it/noventis/">',
-        f'<link rel="canonical" href="https://homeshopspot.com/{GEO}/{SLUG}/landing.html">',
+        r'<link rel="canonical" href="https://shoptrendcrest\.com/it/noventis/">',
+        f'<link rel="canonical" href="https://shoptrendcrest.com/{GEO}/{SLUG}/landing.html">',
         html,
         count=1,
     )
@@ -192,7 +196,7 @@ def process_landing(html: str) -> str:
     html = strip_gtag(html)
     if "<!-- Meta Pixel Code -->" not in html:
         html = html.replace("<head>", "<head>\n" + META_PIXEL + "\n", 1)
-    html = homeshopspotify(html)
+    html = shoptrendcrestify(html)
     if "glacierair-landing.css" not in html:
         html = html.replace(
             "</style>",
@@ -214,19 +218,19 @@ def process_thank_you(html: str) -> str:
     html = strip_gtag(html)
     if "<!-- Meta Pixel Code -->" not in html:
         html = html.replace("<head>", "<head>\n" + META_PIXEL + "\n", 1)
-    html = homeshopspotify(html)
+    html = shoptrendcrestify(html)
     html = re.sub(
-        r'<a href="/" class="site-logo" aria-label="homeshopspot\.com home">.*?</a>',
-        '<a href="/" class="site-logo" aria-label="homeshopspot.com home">\n'
-        '      <span class="site-logo__text"><span class="site-logo__text-primary">homeshopspot</span>'
+        r'<a href="/" class="site-logo" aria-label="shoptrendcrest\.com home">.*?</a>',
+        '<a href="/" class="site-logo" aria-label="shoptrendcrest.com home">\n'
+        '      <span class="site-logo__text"><span class="site-logo__text-primary">shoptrendcrest</span>'
         '<span class="site-logo__text-accent">.com</span></span>\n    </a>',
         html,
         count=1,
         flags=re.DOTALL,
     )
     html = html.replace(
-        'alt="Il team homeshopspot al lavoro: call center e logistica COD"',
-        'alt="Il team homeshopspot al lavoro: call center e logistica COD"',
+        'alt="Il team shoptrendcrest al lavoro: call center e logistica COD"',
+        'alt="Il team shoptrendcrest al lavoro: call center e logistica COD"',
     )
     html = re.sub(
         r"<footer class=\"site-footer\">.*?</footer>",
@@ -272,7 +276,7 @@ def main() -> None:
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{GEO}/{SLUG}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{GEO}/{SLUG}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{GEO}/{SLUG}/landing.html">
 </head>
 <body>
 <p><a href="/{GEO}/{SLUG}/landing.html">Noventis™</a></p>

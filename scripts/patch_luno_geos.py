@@ -84,7 +84,7 @@ def patch_it_source() -> None:
           <input id="street-address" class="cod-form__input" type="text" name="street-address" autocomplete="street-address" placeholder="Via Roma 45, Interno 12, 00100 Roma" required><br>
 
           <input name="subid" type="hidden" value="">
-          <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/it/luno/thank-you.html">
+          <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/it/luno/thank-you.html">
           <div style="margin-top:10px;text-align:center">
             <button name="submit" type="submit">INVIA LA RICHIESTA</button>
           </div>

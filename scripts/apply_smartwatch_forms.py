@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replace smartwatch order forms with homeshopspot Adrice snippets."""
+"""Replace smartwatch order forms with shoptrendcrest Adrice snippets."""
 import importlib.util
 import re
 from pathlib import Path

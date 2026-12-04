@@ -180,7 +180,7 @@ INDEX_TMPL = """<!DOCTYPE html>
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{geo}/{slug}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">
 </head>
 <body>
 <p><a href="/{geo}/{slug}/landing.html">Vacuza™</a></p>
@@ -305,15 +305,15 @@ def transform_landing(html: str, offer_id: str, cfg: dict) -> str:
     html = html.replace("Sweevo™", "Vacuza™")
     html = html.replace("Sweevo", "Vacuza")
     html = html.replace("sweevo", "vacuza")
-    html = html.replace("gbyteit.com", "homeshopspot.com")
-    html = html.replace("info@gbyteit.com", "info@homeshopspot.com")
-    html = html.replace("SUPERADS INTERNATIONAL TECHNOLOGY LIMITED", "Northstar Digital Growth LLC")
-    html = html.replace("RM 1502-A EASEY COMM BLDG 253-261 HENNESSY RD", "32 N Gould St.")
-    html = html.replace("Wan Chai, OldCity", "32 N Gould St., Sheridan, WY 82801, Statele Unite")
-    html = html.replace('site-logo__text-primary">gby</span><span class="site-logo__text-accent">teit', 'site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com')
-    html = html.replace('aria-label="gbyteit home"', 'aria-label="homeshopspot.com home"')
+    html = html.replace("gbyteit.com", "shoptrendcrest.com")
+    html = html.replace("info@gbyteit.com", "info@shoptrendcrest.com")
+    html = html.replace("SUPERADS INTERNATIONAL TECHNOLOGY LIMITED", "CAPITALADV S.R.L.")
+    html = html.replace("RM 1502-A EASEY COMM BLDG 253-261 HENNESSY RD", "32 N OldStreet.")
+    html = html.replace("Wan Chai, OldCity", "32 N OldStreet., Milano, WY 00000, Statele Unite")
+    html = html.replace('site-logo__text-primary">gby</span><span class="site-logo__text-accent">teit', 'site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com')
+    html = html.replace('aria-label="gbyteit home"', 'aria-label="shoptrendcrest.com home"')
     html = html.replace(f'href="/{geo}/"', 'href="/"')
-    html = html.replace('href="https://homeshopspot.com/"', 'href="/"')
+    html = html.replace('href="https://shoptrendcrest.com/"', 'href="/"')
     html = html.replace("/assets/css/sweevo-landing.css", "/assets/css/vacuza-landing.css")
     html = html.replace("/assets/js/sweevo-landing.js", "/assets/js/vacuza-landing.js")
     html = re.sub(r"/assets/img/products/vacuza/([a-z0-9-]+)\.jpg\?v=2", r"/assets/img/products/vacuza/\1.jpg?v=3", html)
@@ -362,11 +362,11 @@ def transform_thank_you(html: str, offer_id: str, cfg: dict) -> str:
     html = normalize_meta_pixel(html)
     html = html.replace("Sweevo™", "Vacuza™")
     html = html.replace("Sweevo", "Vacuza")
-    html = html.replace("gbyteit", "homeshopspot")
-    html = html.replace("info@gbyteit.com", "info@homeshopspot.com")
-    html = html.replace("SUPERADS INTERNATIONAL TECHNOLOGY LIMITED", "Northstar Digital Growth LLC")
-    html = html.replace("RM 1502-A EASEY COMM BLDG 253-261 HENNESSY RD — Wan Chai, OldCity", "32 N Gould St., Sheridan, WY 82801, Statele Unite")
-    html = html.replace('site-logo__text-primary">gby</span><span class="site-logo__text-accent">teit', 'site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com')
+    html = html.replace("gbyteit", "shoptrendcrest")
+    html = html.replace("info@gbyteit.com", "info@shoptrendcrest.com")
+    html = html.replace("SUPERADS INTERNATIONAL TECHNOLOGY LIMITED", "CAPITALADV S.R.L.")
+    html = html.replace("RM 1502-A EASEY COMM BLDG 253-261 HENNESSY RD — Wan Chai, OldCity", "32 N OldStreet., Milano, WY 00000, Statele Unite")
+    html = html.replace('site-logo__text-primary">gby</span><span class="site-logo__text-accent">teit', 'site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com')
     html = html.replace(f'href="/{geo}/"', 'href="/"')
     html = re.sub(r"PRODUCT_SLUG: '[^']+'", f"PRODUCT_SLUG: '{slug}'", html)
     html = re.sub(r"GEO: '[^']+'", f"GEO: '{geo}'", html)

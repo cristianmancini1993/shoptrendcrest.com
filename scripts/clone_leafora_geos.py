@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clone shoptrendcrest LEAFORA landings into homeshopspot.com (native copy per geo)."""
+"""Clone shoptrendcrest LEAFORA landings into shoptrendcrest.com (native copy per geo)."""
 
 from __future__ import annotations
 
@@ -166,7 +166,7 @@ def load_chrome(tr_key: str) -> dict:
 
 
 def fetch(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "homeshopspot-clone/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "shoptrendcrest-clone/1.0"})
     with urllib.request.urlopen(req, timeout=120) as resp:
         return resp.read()
 
@@ -197,15 +197,17 @@ def build_footer(geo: str, t: dict) -> str:
       <div>
         <h4 class="site-footer__heading">{t["contacts"]}</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St., Sheridan, WY 82801, Statele Unite</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — {t["rights"]}
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {t["rights"]}
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>
@@ -259,7 +261,7 @@ def patch_form(html: str, cfg: dict, net) -> str:
     geo = cfg["geo"]
     slug = cfg["slug"]
     forms = net.FORMS[offer_id]
-    ty_url = f"https://homeshopspot.com/{geo}/{slug}/thank-you.html"
+    ty_url = f"https://shoptrendcrest.com/{geo}/{slug}/thank-you.html"
     html = re.sub(r'<input name="uid"[^>]*>', f'<input name="uid" type="hidden" value="{net.UID}" />', html)
     html = re.sub(
         r'<input name="offer"[^>]*>',
@@ -310,8 +312,8 @@ def process_landing(html: str, cfg: dict, net, t: dict) -> str:
     if "<!-- Meta Pixel Code -->" not in html:
         html = html.replace("<head>", "<head>\n" + META_PIXEL + "\n", 1)
 
-    html = html.replace("info@shoptrendcrest.com", "info@homeshopspot.com")
-    html = html.replace("https://shoptrendcrest.com", "https://homeshopspot.com")
+    html = html.replace("info@shoptrendcrest.com", "info@shoptrendcrest.com")
+    html = html.replace("https://shoptrendcrest.com", "https://shoptrendcrest.com")
 
     src_slug_match = re.search(rf"/{geo}/(leafora[^/\"']+)/", html)
     if src_slug_match:
@@ -321,14 +323,14 @@ def process_landing(html: str, cfg: dict, net, t: dict) -> str:
 
     for other_geo in ("pl", "hu", "ro", "de", "lt", "cz", "pt", "es", "sk", "it"):
         html = re.sub(
-            rf"https://homeshopspot\.com/{other_geo}/leafora-\d+/thank-you/?",
-            f"https://homeshopspot.com/{geo}/{slug}/thank-you.html",
+            rf"https://shoptrendcrest\.com/{other_geo}/leafora-\d+/thank-you/?",
+            f"https://shoptrendcrest.com/{geo}/{slug}/thank-you.html",
             html,
         )
 
     html = re.sub(
-        r'<link rel="canonical" href="https://homeshopspot\.com/[^"]+">',
-        f'<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">',
+        r'<link rel="canonical" href="https://shoptrendcrest\.com/[^"]+">',
+        f'<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">',
         html,
         count=1,
     )
@@ -409,7 +411,7 @@ def write_index(cfg: dict) -> str:
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{geo}/{slug}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">
 </head>
 <body>
 <p><a href="/{geo}/{slug}/landing.html">LEAFORA™</a></p>

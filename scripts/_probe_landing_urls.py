@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ctx = ssl.create_default_context()
-domain = "gadgetshifthub.com"
+domain = "shoptrendcrest.com"
 samples = [
     ROOT / "de" / "yardmax-3188" / "landing.html",
     ROOT / "cz" / "hypertrimmer" / "landing.html",

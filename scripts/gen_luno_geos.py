@@ -63,7 +63,7 @@ def load_mod(name: str, path: Path):
 
 
 def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "homeshopspot-luno-gen/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "shoptrendcrest-luno-gen/1.0"})
     with urllib.request.urlopen(req, timeout=120) as resp:
         return resp.read().decode("utf-8", "replace")
 
@@ -115,15 +115,17 @@ def build_footer(geo: str, lang: str, chrome) -> str:
       <div>
         <h4 class="site-footer__heading">{t["contacts"]}</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St., Sheridan, WY 82801, United States</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — {t["rights"]}
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {t["rights"]}
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>
@@ -183,7 +185,7 @@ def process_landing(html: str, offer_id: str, cfg: dict, net, chrome) -> str:
     src_slug = f"driovo-{offer_id}"
     price, currency = cfg["price"], cfg["currency"]
     forms = net.FORMS[offer_id]
-    ty_url = f"https://homeshopspot.com/{geo}/{slug}/thank-you.html"
+    ty_url = f"https://shoptrendcrest.com/{geo}/{slug}/thank-you.html"
 
     html = re.sub(
         r"<!-- Google tag \(gtag\.js\) -->.*?</script>\s*<script>.*?</script>\s*",
@@ -212,21 +214,21 @@ def process_landing(html: str, offer_id: str, cfg: dict, net, chrome) -> str:
     html = re.sub(r"review-([12])\.webp\?v=3", r"review-\1.webp?v=4", html)
     html = html.replace("review-3.webp?v=3", "review-3.jpg?v=5")
 
-    html = html.replace("shoproomdock.com", "homeshopspot.com")
-    html = html.replace("shoproomdock", "homeshopspot")
+    html = html.replace("shoproomdock.com", "shoptrendcrest.com")
+    html = html.replace("shoproomdock", "shoptrendcrest")
     html = html.replace(f"/{geo}/{src_slug}/", f"/{geo}/{slug}/")
     html = html.replace(f"driovo-{offer_id}", slug)
     html = html.replace(f"luno-{offer_id}/thank-you/", ty_url)
 
     html = re.sub(
         r'<link rel="canonical" href="[^"]+">',
-        f'<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">',
+        f'<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">',
         html,
         count=1,
     )
     html = re.sub(
         r'<meta property="og:url" content="[^"]+">',
-        f'<meta property="og:url" content="https://homeshopspot.com/{geo}/{slug}/landing.html">',
+        f'<meta property="og:url" content="https://shoptrendcrest.com/{geo}/{slug}/landing.html">',
         html,
         count=1,
     )
@@ -316,7 +318,7 @@ def process_landing(html: str, offer_id: str, cfg: dict, net, chrome) -> str:
         flags=re.DOTALL,
     )
 
-    html = html.replace("The Lead Empire L.L.C-FZ", "Northstar Digital Growth LLC")
+    html = html.replace("The Lead Empire L.L.C-FZ", "CAPITALADV S.R.L.")
     return html
 
 
@@ -339,7 +341,7 @@ def process_thank_you(html: str, offer_id: str, cfg: dict, net, chrome) -> str:
         html = html.replace("<head>", "<head>\n" + META_PIXEL + "\n", 1)
 
     html = html.replace("Driovo™", "LUNO™").replace("Driovo", "LUNO")
-    html = html.replace("shoproomdock.com", "homeshopspot.com").replace("shoproomdock", "homeshopspot")
+    html = html.replace("shoproomdock.com", "shoptrendcrest.com").replace("shoproomdock", "shoptrendcrest")
     html = re.sub(r'lang="[a-z]{2}"', f'lang="{lang}"', html, count=1)
 
     html = re.sub(
@@ -434,7 +436,7 @@ def write_index(cfg: dict, offer_id: str) -> str:
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{geo}/{slug}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">
 </head>
 <body>
 <p><a href="/{geo}/{slug}/landing.html">LUNO™</a></p>

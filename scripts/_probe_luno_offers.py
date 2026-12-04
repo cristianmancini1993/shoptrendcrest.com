@@ -14,7 +14,7 @@ OFFERS = [
 ]
 BASES = [
     "https://shoproomdock.com",
-    "https://homeshopspot.com",
+    "https://shoptrendcrest.com",
     "https://shoptrendcrest.com",
 ]
 

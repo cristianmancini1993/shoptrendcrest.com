@@ -9,7 +9,7 @@ _SPECS: dict[str, dict] = {
     "1745": {
         "lp": "1765",
         "key": "f17f8e987caae9306820990299daea5640362191",
-        "ty": "https://homeshopspot.com/pl/leafora-1745/thank-you.html",
+        "ty": "https://shoptrendcrest.com/pl/leafora-1745/thank-you.html",
         "name_l": "Imię i nazwisko*",
         "name_ph": "Jan Kowalski",
         "tel_l": "Numer telefonu*",
@@ -21,7 +21,7 @@ _SPECS: dict[str, dict] = {
     "2653": {
         "lp": "2680",
         "key": "af164f26915f3f205a3a86e4a992c9a1e1f0810e",
-        "ty": "https://homeshopspot.com/hu/leafora-2653/thank-you.html",
+        "ty": "https://shoptrendcrest.com/hu/leafora-2653/thank-you.html",
         "name_l": "Teljes név*",
         "name_ph": "Kovács János",
         "tel_l": "Telefonszám*",
@@ -33,7 +33,7 @@ _SPECS: dict[str, dict] = {
     "2657": {
         "lp": "2684",
         "key": "fd96f2903b946bafd653b169ed92a261377c511c",
-        "ty": "https://homeshopspot.com/ro/leafora-2657/thank-you.html",
+        "ty": "https://shoptrendcrest.com/ro/leafora-2657/thank-you.html",
         "name_l": "Nume și prenume*",
         "name_ph": "Ion Popescu",
         "tel_l": "Număr de telefon*",
@@ -45,7 +45,7 @@ _SPECS: dict[str, dict] = {
     "3188": {
         "lp": "3222",
         "key": "55e86b78a65b5f9328ee24dc43b0391bb18a635e",
-        "ty": "https://homeshopspot.com/de/leafora-3188/thank-you.html",
+        "ty": "https://shoptrendcrest.com/de/leafora-3188/thank-you.html",
         "name_l": "Vor- und Nachname*",
         "name_ph": "Hans Müller",
         "tel_l": "Telefonnummer*",
@@ -57,7 +57,7 @@ _SPECS: dict[str, dict] = {
     "3189": {
         "lp": "3223",
         "key": "9f02b625377ebce06b1be0a33385b863ebdf3f50",
-        "ty": "https://homeshopspot.com/lt/leafora-3189/thank-you.html",
+        "ty": "https://shoptrendcrest.com/lt/leafora-3189/thank-you.html",
         "name_l": "Vardas ir pavardė*",
         "name_ph": "Jonas Petraitis",
         "tel_l": "Telefono numeris*",
@@ -69,7 +69,7 @@ _SPECS: dict[str, dict] = {
     "3190": {
         "lp": "3224",
         "key": "c06e21866c335186775b297703801325c9f98e12",
-        "ty": "https://homeshopspot.com/cz/leafora-3190/thank-you.html",
+        "ty": "https://shoptrendcrest.com/cz/leafora-3190/thank-you.html",
         "name_l": "Jméno a příjmení*",
         "name_ph": "Jan Novák",
         "tel_l": "Telefonní číslo*",
@@ -81,7 +81,7 @@ _SPECS: dict[str, dict] = {
     "3191": {
         "lp": "3225",
         "key": "f76296955190b857ec8a5960f7bf6dbb128d21a7",
-        "ty": "https://homeshopspot.com/pt/leafora-3191/thank-you.html",
+        "ty": "https://shoptrendcrest.com/pt/leafora-3191/thank-you.html",
         "name_l": "Nome completo*",
         "name_ph": "João Silva",
         "tel_l": "Número de telefone*",
@@ -93,7 +93,7 @@ _SPECS: dict[str, dict] = {
     "3192": {
         "lp": "3226",
         "key": "3a38abb7bbcf3f3508fb04e8b366fa2b02a047a2",
-        "ty": "https://homeshopspot.com/es/leafora-3192/thank-you.html",
+        "ty": "https://shoptrendcrest.com/es/leafora-3192/thank-you.html",
         "name_l": "Nombre y apellidos*",
         "name_ph": "Juan García",
         "tel_l": "Número de teléfono*",
@@ -105,7 +105,7 @@ _SPECS: dict[str, dict] = {
     "4065": {
         "lp": "4105",
         "key": "d7bfe1e7694bb53280d53f9d630671d29fb21e89",
-        "ty": "https://homeshopspot.com/sk/leafora-4065/thank-you.html",
+        "ty": "https://shoptrendcrest.com/sk/leafora-4065/thank-you.html",
         "name_l": "Meno a priezvisko*",
         "name_ph": "Ján Novák",
         "tel_l": "Telefónne číslo*",
@@ -117,7 +117,7 @@ _SPECS: dict[str, dict] = {
     "4066": {
         "lp": "4106",
         "key": "fac6ba9f94744f3ddccdfab05b01084b95c08d1c",
-        "ty": "https://homeshopspot.com/lv/leafora-4066/thank-you.html",
+        "ty": "https://shoptrendcrest.com/lv/leafora-4066/thank-you.html",
         "name_l": "Vārds un uzvārds*",
         "name_ph": "Jānis Bērziņš",
         "tel_l": "Tālruņa numurs*",
@@ -129,7 +129,7 @@ _SPECS: dict[str, dict] = {
     "4188": {
         "lp": "4228",
         "key": "fc5af37bfce57261f13c388e66f8053db7ee5f16",
-        "ty": "https://homeshopspot.com/it/leafora-4188/thank-you.html",
+        "ty": "https://shoptrendcrest.com/it/leafora-4188/thank-you.html",
         "name_l": "Nome e cognome*",
         "name_ph": "Mario Rossi",
         "tel_l": "Numero di telefono*",

@@ -133,7 +133,7 @@ def build_form(rel: str) -> str:
     lang = meta["lang"]
     c = COPY[lang]
     fields = tm_order_fields_html(LANG_TO_GEO[lang], indent="")
-    thankyou = f"https://gadgetshifthub.com/{rel}/thank-you.html"
+    thankyou = f"https://shoptrendcrest.com/{rel}/thank-you.html"
     return f"""<form class="tm-order-form order-form" action="{ACTION}" method="post">
 {fields}
 <input name="uid" type="hidden" value="{UID}" />

@@ -8,13 +8,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 OLD_COMPANY = "BlueVision Interactive Limited"
-NEW_COMPANY = "Northstar Digital Growth LLC"
+NEW_COMPANY = "CAPITALADV S.R.L."
 
 OLD_ADDRESS_FULL = (
     "Flat/RM07, 19F, Kodak House II, 39 Healthy street East, "
     "North Point, OldIsland, OldCity"
 )
-NEW_ADDRESS_FULL = "32 N Gould St., Sheridan, WY 82801, Statele Unite"
+NEW_ADDRESS_FULL = "32 N OldStreet., Milano, WY 00000, Statele Unite"
 
 OLD_ADDRESS_SHORT = "39 Healthy street East, North Point, OldIsland, OldCity"
 
@@ -24,28 +24,28 @@ REPLACEMENTS = [
     (OLD_ADDRESS_SHORT, NEW_ADDRESS_FULL),
     (
         "Flat/RM07, 19F, Kodak House II<br>\n39 Healthy street East, North Point<br>\nOldIsland, OldCity",
-        "32 N Gould St.<br>\nSheridan, WY 82801<br>\nStatele Unite",
+        "32 N OldStreet.<br>\nMilano, WY 00000<br>\nStatele Unite",
     ),
     (
         "Flat/RM07, 19F, Kodak House II<br>\r\n39 Healthy street East, North Point<br>\r\nOldIsland, OldCity",
-        "32 N Gould St.<br>\r\nSheridan, WY 82801<br>\r\nStatele Unite",
+        "32 N OldStreet.<br>\r\nMilano, WY 00000<br>\r\nStatele Unite",
     ),
     (
         "Flat/RM07, 19F, Kodak House II<br>\n39 Healthy street East, North Point<br>\nOldIsland, OldCity<br>",
-        "32 N Gould St.<br>\nSheridan, WY 82801<br>\nStatele Unite<br>",
+        "32 N OldStreet.<br>\nMilano, WY 00000<br>\nStatele Unite<br>",
     ),
     (
         '      "Flat/RM07, 19F, Kodak House II",\n      "39 Healthy street East, North Point, OldIsland, OldCity"',
-        '      "32 N Gould St.",\n      "Sheridan, WY 82801, Statele Unite"',
+        '      "32 N OldStreet.",\n      "Milano, WY 00000, Statele Unite"',
     ),
-    ("North Point, OldCity", "Sheridan, WY, Statele Unite"),
-    ("North Point, OldIsland, OldCity", "Sheridan, WY 82801, Statele Unite"),
+    ("North Point, OldCity", "Milano, WY, Statele Unite"),
+    ("North Point, OldIsland, OldCity", "Milano, WY 00000, Statele Unite"),
     (
         "headquarters in 39 Healthy street East, North Point, OldIsland, OldCity",
-        "headquarters at 32 N Gould St., Sheridan, WY 82801, Statele Unite",
+        "headquarters at 32 N OldStreet., Milano, WY 00000, Statele Unite",
     ),
-    ("Flat/RM07, 19F, Kodak House II", "32 N Gould St."),
-    ("39 Healthy street East, North Point", "Sheridan, WY 82801"),
+    ("Flat/RM07, 19F, Kodak House II", "32 N OldStreet."),
+    ("39 Healthy street East, North Point", "Milano, WY 00000"),
     ("OldIsland, OldCity", "Statele Unite"),
 ]
 

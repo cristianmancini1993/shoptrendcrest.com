@@ -71,7 +71,7 @@ def fmt_price(amount: float, currency: str) -> str:
 
 
 def base_url(offer: dict) -> str:
-    return f"https://gadgetshifthub.com/{offer['geo']}/{slug_for(offer)}/"
+    return f"https://shoptrendcrest.com/{offer['geo']}/{slug_for(offer)}/"
 
 
 def ty_url(offer: dict) -> str:
@@ -122,7 +122,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             sub(c, "meta_desc", price=now),
         ),
         (
-            '<link rel="canonical" href="https://gadgetshifthub.com/it/italy/">',
+            '<link rel="canonical" href="https://shoptrendcrest.com/it/italy/">',
             f'<link rel="canonical" href="{base}">',
         ),
         (
@@ -134,7 +134,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             f'<meta property="og:description" content="{sub(c, "og_desc", price=now)}">',
         ),
         (
-            '<meta property="og:url" content="https://gadgetshifthub.com/it/italy/">',
+            '<meta property="og:url" content="https://shoptrendcrest.com/it/italy/">',
             f'<meta property="og:url" content="{base}">',
         ),
         ("  GEO: 'it',", f"  GEO: '{geo}',"),
@@ -146,7 +146,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ("  FORM_OFFER: '2635',", f"  FORM_OFFER: '{oid}',"),
         ("  FORM_LP: '2662',", f"  FORM_LP: '{lp}',"),
         (
-            "  THANKYOU_URL: 'https://gadgetshifthub.com/it/italy/thank-you.html',",
+            "  THANKYOU_URL: 'https://shoptrendcrest.com/it/italy/thank-you.html',",
             f"  THANKYOU_URL: '{ty}',",
         ),
         ("Usiamo cookie tecnici e di terze parti per migliorare la tua esperienza e per analisi.", c["cookie_text"]),
@@ -238,7 +238,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ('<input name="offer" type="hidden" value="2635">', f'<input name="offer" type="hidden" value="{oid}">'),
         ('<input name="lp" type="hidden" value="2662">', f'<input name="lp" type="hidden" value="{lp}">'),
         (
-            'value="https://gadgetshifthub.com/it/italy/thank-you.html"',
+            'value="https://shoptrendcrest.com/it/italy/thank-you.html"',
             f'value="{ty}"',
         ),
         ("CONFERMA ORDINE", c["btn_submit"]),
@@ -495,7 +495,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             "Il tuo ordine AUREN™ è stato ricevuto. Resta solo un passaggio: rispondere alla chiamata del nostro operatore per confermare i dati.",
             c["ty_meta"],
         ),
-        ("https://gadgetshifthub.com/it/italy/thank-you.html", ty),
+        ("https://shoptrendcrest.com/it/italy/thank-you.html", ty),
         ("  GEO: 'it',", f"  GEO: '{geo}',"),
         ("  PRODUCT_SLUG: 'italy',", f"  PRODUCT_SLUG: '{slug}',"),
         ("  CURRENCY: 'EUR',", f"  CURRENCY: '{cur}',"),
@@ -510,7 +510,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             c["ty_sub"],
         ),
         (
-            'alt="Il team gadgetshifthub al lavoro: call center e logistica COD"',
+            'alt="Il team shoptrendcrest al lavoro: call center e logistica COD"',
             f'alt="{c["ty_img_alt"]}"',
         ),
         ("👇 Cosa fare adesso", c["ty_act_eye"]),

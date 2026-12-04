@@ -7,7 +7,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "scripts/_tmp_embera_source.html"
 OUT_DIR = ROOT / "it/italy"
-BASE = "https://gadgetshifthub.com/it/italy"
+BASE = "https://shoptrendcrest.com/it/italy"
 
 FORM_UID = "019fd3ba-5142-7ab3-b965-8163a326c7f9"
 FORM_WEBHOOK = "https://hook.eu2.make.com/lynkdu9dee6imynkym5wtses9339q95h"
@@ -15,9 +15,9 @@ FORM_KEY = "a8f3f892387f175bf6e35938d46afdb47069fd18"
 TY = f"{BASE}/thank-you.html"
 
 FOOTER = """<footer class="site-footer"><div class="container">
-<div class="site-footer__top"><p class="site-footer__powered">gadgetshifthub.com — Gestito da <strong>Netmart LLC</strong></p></div><div class="site-footer__grid">
+<div class="site-footer__top"><p class="site-footer__powered">shoptrendcrest.com — Gestito da <strong>CAPITALADV S.R.L.</strong></p></div><div class="site-footer__grid">
 <div>
-<a aria-label="gadgetshifthub.com home" class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">gadgetshifthub</span><span class="site-logo__text-accent">.com</span></span></a>
+<a aria-label="shoptrendcrest.com home" class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span></a>
 <p class="site-footer__blurb">Soluzioni per la casa, spedizione veloce e pagamento in contrassegno.</p>
 </div>
 <div>
@@ -35,11 +35,11 @@ FOOTER = """<footer class="site-footer"><div class="container">
 <div>
 <h4 class="site-footer__heading">Contatti</h4>
 <ul class="site-footer__list">
-<li><a href="mailto:info@gadgetshifthub.com">info@gadgetshifthub.com</a></li>
+<li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
 </ul>
 </div>
 </div>
-<div class="site-footer__entity"><p class="site-footer__entity-name"><strong>Netmart LLC</strong></p><p class="site-footer__entity-address">County of Sussex 16192 Coastal Hwy<br/>Lewes, DE 19958-3608, Stati Uniti</p></div><div class="site-footer__bottom">© <span data-year="">2026</span> gadgetshifthub.com — Gestito da <strong>Netmart LLC</strong></div>
+<div class="site-footer__entity"><p class="site-footer__entity-name"><strong>CAPITALADV S.R.L.</strong></p><p class="site-footer__entity-address">CORSO BUENOS AIRES 64<br/>20124 Milano<br/>Italy</p></div><div class="site-footer__bottom">© <span data-year="">2026</span> shoptrendcrest.com — Gestito da <strong>CAPITALADV S.R.L.</strong></div>
 </div></footer>"""
 
 COPY_REPLACEMENTS = [
@@ -173,13 +173,13 @@ def build_index() -> str:
             raise SystemExit(f"Missing copy block: {old[:80]!r}...")
         html = html.replace(old, new)
 
-    html = html.replace("devicegridbay.com", "gadgetshifthub.com")
+    html = html.replace("devicegridbay.com", "shoptrendcrest.com")
     html = html.replace("embera-2635", "italy")
     html = html.replace(
-        "https://gadgetshifthub.com/it/italy/thank-you/",
+        "https://shoptrendcrest.com/it/italy/thank-you/",
         TY,
     )
-    html = html.replace("info@devicegridbay.com", "info@gadgetshifthub.com")
+    html = html.replace("info@devicegridbay.com", "info@shoptrendcrest.com")
     html = html.replace("/assets/img/products/embera/", "/assets/img/products/auren/")
     html = html.replace("EMBERA™", "AUREN™")
     html = html.replace("EMBERA", "AUREN")
@@ -233,8 +233,8 @@ def build_index() -> str:
     html = re.sub(r"<footer class=\"site-footer\">.*?</footer>", FOOTER, html, flags=re.DOTALL)
 
     html = html.replace(
-        'content="https://gadgetshifthub.com/assets/img/products/auren/hero.webp?v=1"',
-        'content="https://gadgetshifthub.com/assets/img/products/auren/hero.webp?v=20261028"',
+        'content="https://shoptrendcrest.com/assets/img/products/auren/hero.webp?v=1"',
+        'content="https://shoptrendcrest.com/assets/img/products/auren/hero.webp?v=20261028"',
     )
     html = html.replace("/assets/img/products/auren/", "/assets/img/products/auren/")
     html = html.replace("hero.webp?v=1", "hero.webp?v=20261028")
@@ -253,7 +253,7 @@ def build_thankyou() -> str:
     for a, b in reps:
         ty = ty.replace(a, b)
     ty = ty.replace(
-        "https://gadgetshifthub.com/it/italy/thank-you.html",
+        "https://shoptrendcrest.com/it/italy/thank-you.html",
         TY,
     )
     return ty

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adrice Network form HTML for ZELTO™ — gadgetshifthub.com."""
+"""Adrice Network form HTML for ZELTO™ — shoptrendcrest.com."""
 from __future__ import annotations
 
 from _zelto_form_ui import FORM_UI, OFFER_GEO, OFFER_LP_KEY
@@ -11,7 +11,7 @@ SCRIPT = "https://offers.adricenetwork.com/forms/html/js-v2/"
 
 
 def thankyou_url(geo: str, offer: str) -> str:
-    return f"https://gadgetshifthub.com/{geo}/zelto-{offer}/thank-you/"
+    return f"https://shoptrendcrest.com/{geo}/zelto-{offer}/thank-you/"
 
 
 def _offer_key(offer: str) -> tuple[str, str]:

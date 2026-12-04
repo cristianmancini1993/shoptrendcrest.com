@@ -123,7 +123,7 @@ LOCALES = {
         'ty_desc': 'Comanda ta VALMORA™ a fost primită. Rămâne un singur pas: răspunde la apelul operatorului nostru pentru a confirma datele.',
         'ty_h1': 'Comanda ta a fost înregistrată cu succes!',
         'ty_sub': 'Perfect — comanda ta este în procesare. Pentru a o finaliza și a porni expedierea lipsește doar <strong>confirmarea telefonică</strong>.',
-        'ty_alt': 'Echipa gadgetshifthub la lucru: call center și logistică COD',
+        'ty_alt': 'Echipa shoptrendcrest la lucru: call center și logistică COD',
         'ty_eyebrow': '👇 Ce trebuie să faci acum',
         'ty_action_title': '📞 Răspunde la apelul de confirmare',
         'ty_action_body': 'Un operator te va suna <strong>în următoarele ore</strong> pentru a confirma comanda și detaliile de livrare.',

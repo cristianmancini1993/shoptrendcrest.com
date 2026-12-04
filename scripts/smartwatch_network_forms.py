@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Smartwatch / Ultrawatch — homeshopspot Adrice credentials."""
+"""Smartwatch / Ultrawatch — shoptrendcrest Adrice credentials."""
 
 UID = "019fd3be-dca9-7be5-9ba1-36a2f751f582"
 WEBHOOK = "https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o"

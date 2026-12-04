@@ -334,8 +334,8 @@ def transform_index(html: str, offer: dict, c: dict) -> str:
 
     out = html.replace('lang="it"', f'lang="{lang}"')
     out = out.replace(
-        "https://gadgetshifthub.com/it/nuvia/",
-        f"https://gadgetshifthub.com/{geo}/{slug}/",
+        "https://shoptrendcrest.com/it/nuvia/",
+        f"https://shoptrendcrest.com/{geo}/{slug}/",
     )
     out = re.sub(
         r"window\.SITE_CONFIG = \{.*?\};",
@@ -420,7 +420,7 @@ def transform_thank_you(html: str, offer: dict, c: dict) -> str:
         c["ty_sub"],
     )
     out = out.replace(
-        "Il team gadgetshifthub al lavoro: call center e logistica COD",
+        "Il team shoptrendcrest al lavoro: call center e logistica COD",
         c["ty_alt"],
     )
     out = out.replace("👇 Cosa devi fare adesso", c["ty_eyebrow"])
@@ -497,7 +497,7 @@ def main() -> list[str]:
         (out_dir / "index.html").write_text(index_html, encoding="utf-8")
         (out_dir / "thank-you.html").write_text(ty_html, encoding="utf-8")
         created += 2
-        urls.append(f"https://gadgetshifthub.com/{offer['geo']}/{offer['slug']}/")
+        urls.append(f"https://shoptrendcrest.com/{offer['geo']}/{offer['slug']}/")
         print(
             f"OK {offer['geo']}/{offer['slug']}/  "
             f"price={fmt_price(offer['price'], offer['currency'], offer.get('display'))}  "

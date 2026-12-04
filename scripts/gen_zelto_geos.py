@@ -13,7 +13,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts.ai_image_notice_i18n import insert_ai_notice_in_site_footer
 
-DOMAIN = "gadgetshifthub.com"
+DOMAIN = "shoptrendcrest.com"
 SKIP_OVERWRITE_OFFERS = frozenset({"3990"})
 
 IT_LANDING = ROOT / "it" / "zelto-3990" / "index.html"
@@ -328,16 +328,16 @@ def apply_footer(html: str, tr: dict, geo: str) -> str:
         html = html.replace("Gestito da", tr["footer_managed"])
     powered_top = tr.get(
         "footer_powered_top",
-        "gadgetshifthub.com — Gestito da <strong>Netmart LLC</strong>",
+        "shoptrendcrest.com — Gestito da <strong>CAPITALADV S.R.L.</strong>",
     )
     html = html.replace(
-        "gadgetshifthub.com — Gestito da <strong>Netmart LLC</strong></p>",
+        "shoptrendcrest.com — Gestito da <strong>CAPITALADV S.R.L.</strong></p>",
         f"{powered_top}</p>",
         1,
     )
     powered_bottom = tr.get(
         "footer_powered_bottom",
-        "gadgetshifthub.com — Gestito da <strong>Netmart LLC</strong>",
+        "shoptrendcrest.com — Gestito da <strong>CAPITALADV S.R.L.</strong>",
     )
     html = re.sub(
         r'<div class="site-footer__bottom">© <span data-year="">\d+</span> [^<]+</div>',
@@ -407,7 +407,7 @@ def render_landing(
     html = it_html
     html = html.replace('lang="it"', f'lang="{cfg["lang"]}"', 1)
     html = html.replace(
-        "https://gadgetshifthub.com/it/zelto-3990/",
+        "https://shoptrendcrest.com/it/zelto-3990/",
         landing_url,
     )
     html = re.sub(
@@ -608,7 +608,7 @@ def render_landing(
     html = apply_why_alts(html, tr, it_by_key)
     html = apply_footer(html, tr, geo)
     html = insert_ai_notice_in_site_footer(html, cfg["lang"])
-    html = html.replace("shoptrendcrest", "gadgetshifthub")
+    html = html.replace("shoptrendcrest", "shoptrendcrest")
 
     if OFFER_PATH_SYNC.strip() not in html:
         html = html.replace("</body>", OFFER_PATH_SYNC + "\n</body>", 1)
@@ -704,7 +704,7 @@ def render_thank_you(
     was = fmt_price(list_was_price(cfg), cfg["currency"])
     html = apply_price_remants(html, now, was)
     html = html.replace(
-        "https://gadgetshifthub.com/it/zelto-3990/thank-you.html",
+        "https://shoptrendcrest.com/it/zelto-3990/thank-you.html",
         ty_url,
     )
     html = html.replace("/it/", f"/{geo}/")
@@ -720,7 +720,7 @@ def render_thank_you(
     if cfg["currency"] == "EUR":
         html = normalize_euro_spacing(html)
     html = apply_footer(html, tr, geo)
-    html = html.replace("shoptrendcrest", "gadgetshifthub")
+    html = html.replace("shoptrendcrest", "shoptrendcrest")
     return html
 
 

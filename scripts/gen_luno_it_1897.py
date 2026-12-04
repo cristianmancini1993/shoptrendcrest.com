@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build homeshopspot IT LUNO offer #1897 landing + thank-you from it/luno templates."""
+"""Build shoptrendcrest IT LUNO offer #1897 landing + thank-you from it/luno templates."""
 
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ GEO = "it"
 SRC_LANDING = ROOT / GEO / "luno" / "landing.html"
 SRC_TY = ROOT / GEO / "luno" / "thank-you.html"
 OUT_DIR = ROOT / GEO / SLUG
-BASE = "https://homeshopspot.com"
+BASE = "https://shoptrendcrest.com"
 
 
 def form_block(ty_url: str) -> str:

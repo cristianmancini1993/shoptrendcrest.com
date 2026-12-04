@@ -17,12 +17,12 @@ def fix_text(text: str) -> tuple[str, int]:
         value = match.group(2)
         if value.startswith("https://"):
             return match.group(0)
-        if value.startswith("gadgetshifthub.com/"):
+        if value.startswith("shoptrendcrest.com/"):
             value = "https://" + value
         elif value.startswith("/"):
-            value = "https://gadgetshifthub.com" + value
+            value = "https://shoptrendcrest.com" + value
         else:
-            value = "https://gadgetshifthub.com/" + value.lstrip("/")
+            value = "https://shoptrendcrest.com/" + value.lstrip("/")
         return match.group(1) + value + match.group(3)
 
     new_text, count = PATTERN.subn(repl, text)

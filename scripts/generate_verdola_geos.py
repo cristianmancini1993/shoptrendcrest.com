@@ -141,7 +141,7 @@ PACKS["ro"] = {
     "ty_nh": "📋 Ce se întâmplă după",
     "ty_s": ["Răspunde și <strong>confirmă datele</strong>", "Expediere în <strong>24–48 ore</strong>", "Livrare și <strong>ramburs</strong>"],
     "ty_b": ("🔒 Ramburs la livrare", "🛡️ Garanție 24 luni", "🔐 Protecție SSL"),
-    "ty_alt": "Echipa homeshopspot — call center și ramburs",
+    "ty_alt": "Echipa shoptrendcrest — call center și ramburs",
 }
 
 PACKS["cz"] = {
@@ -263,7 +263,7 @@ PACKS["cz"] = {
     "ty_nh": "📋 Co bude dál",
     "ty_s": ["Přijměte hovor a <strong>potvrďte údaje</strong>", "Odeslání do <strong>24–48 hodin</strong>", "Doručení a <strong>platba na dobírku</strong>"],
     "ty_b": ("🔒 Platba na dobírku", "🛡️ Záruka 24 měsíců", "🔐 Ochrana SSL"),
-    "ty_alt": "Tým homeshopspot — call centrum a dobírka",
+    "ty_alt": "Tým shoptrendcrest — call centrum a dobírka",
 }
 
 # Continue with hu, sk, pl, de in same structure — loaded from companion below
@@ -276,7 +276,7 @@ def tags(xs):
 
 def landing(g, t):
     slug = f"verdola-{g['code']}"
-    base = f"https://homeshopspot.com/{g['geo']}/{slug}"
+    base = f"https://shoptrendcrest.com/{g['geo']}/{slug}"
     price, was = g["now"], g["was"]
     cta, ctab = t["cta"].format(price=price), t["cta_b"].format(price=price)
     rows = "\n".join(
@@ -328,7 +328,7 @@ src="https://www.facebook.com/tr?id=1405442415117529&ev=PageView&noscript=1"
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{t['title']}</title>
 <meta name="description" content="{t['desc']}">
-<meta name="contact" content="info@homeshopspot.com">
+<meta name="contact" content="info@shoptrendcrest.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="{base}/landing.html">
 <link rel="alternate" hreflang="{g['lang']}" href="{base}/landing.html">
@@ -336,7 +336,7 @@ src="https://www.facebook.com/tr?id=1405442415117529&ev=PageView&noscript=1"
 <meta property="og:type" content="product">
 <meta property="og:title" content="{t['og_title']}">
 <meta property="og:description" content="{t['og_desc']}">
-<meta property="og:image" content="https://homeshopspot.com/assets/img/products/verdola/hero.webp">
+<meta property="og:image" content="https://shoptrendcrest.com/assets/img/products/verdola/hero.webp">
 <meta property="og:url" content="{base}/landing.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -349,7 +349,7 @@ src="https://www.facebook.com/tr?id=1405442415117529&ev=PageView&noscript=1"
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "{t['pname']}",
-  "image": "https://homeshopspot.com/assets/img/products/verdola/hero.webp",
+  "image": "https://shoptrendcrest.com/assets/img/products/verdola/hero.webp",
   "description": "{t['pdesc']}",
   "brand": {{ "@type": "Brand", "name": "Verdola" }},
   "offers": {{
@@ -558,16 +558,18 @@ window.SITE_CONFIG = {{
       <div>
         <h4 class="site-footer__heading">{t['fcon']}</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St.</li>
-          <li>32 N Gould St., Sheridan, WY 82801, Statele Unite</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>32 N OldStreet.</li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — {t['rights']}
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {t['rights']}
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>
@@ -611,7 +613,7 @@ src="https://www.facebook.com/tr?id=1405442415117529&ev=PageView&noscript=1"
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{t['ty_title']}</title>
 <meta name="description" content="{t['ty_desc']}">
-<meta name="contact" content="info@homeshopspot.com">
+<meta name="contact" content="info@shoptrendcrest.com">
 <meta name="theme-color" content="#16a34a">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -666,8 +668,8 @@ window.SITE_CONFIG = {{
 <body>
 <header class="site-header">
   <div class="site-header__inner">
-    <a href="/" class="site-logo" aria-label="homeshopspot.com home">
-      <span class="site-logo__text"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span>
+    <a href="/" class="site-logo" aria-label="shoptrendcrest.com home">
+      <span class="site-logo__text"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span>
     </a>
   </div>
 </header>
@@ -706,7 +708,7 @@ window.SITE_CONFIG = {{
 </main>
 <footer class="site-footer"><div class="container">
   <div class="site-footer__grid">
-    <div><a href="/" class="site-logo"><span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">homeshopspot</span><span class="site-logo__text-accent">.com</span></span></a></div>
+    <div><a href="/" class="site-logo"><span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">shoptrendcrest</span><span class="site-logo__text-accent">.com</span></span></a></div>
     <div>
       <h4 class="site-footer__heading">{t['finfo']}</h4>
       <ul class="site-footer__list">
@@ -716,14 +718,16 @@ window.SITE_CONFIG = {{
     <div>
       <h4 class="site-footer__heading">{t['fcon']}</h4>
       <ul class="site-footer__list">
-        <li><strong>Northstar Digital Growth LLC</strong></li>
-        <li>32 N Gould St., Sheridan, WY 82801, Statele Unite</li>
-        <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+        <li><strong>CAPITALADV S.R.L.</strong></li>
+        <li>CORSO BUENOS AIRES 64</li>
+        <li>20124 Milano</li>
+        <li>Italy</li>
+        <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
       </ul>
     </div>
   </div>
   {ty_ai_notice}
-  <div class="site-footer__bottom">© <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — {t['rights']} <a href="/">homeshopspot.com</a></div>
+  <div class="site-footer__bottom">© <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {t['rights']} <a href="/">shoptrendcrest.com</a></div>
 </div></footer>
 <!-- Meta Pixel Purchase event -->
 <script>
@@ -757,7 +761,7 @@ def index(g):
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url={path}">
-<link rel="canonical" href="https://homeshopspot.com{path}">
+<link rel="canonical" href="https://shoptrendcrest.com{path}">
 </head>
 <body>
 <p><a href="{path}">Verdola™</a></p>

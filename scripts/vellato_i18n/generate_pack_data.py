@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Build pack_data/*.json from hubaurashop granvello packs + VELLATO copy tables."""
+"""Build pack_data/*.json from shoptrendcrest granvello packs + VELLATO copy tables."""
 from __future__ import annotations
 
 import importlib.util
@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-HUB_PACK = Path(__file__).resolve().parents[3] / "hubaurashop.com" / "scripts" / "granvello_i18n" / "pack_data"
+HUB_PACK = Path(__file__).resolve().parents[3] / "shoptrendcrest.com" / "scripts" / "granvello_i18n" / "pack_data"
 OUT = Path(__file__).parent / "pack_data"
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -145,8 +145,8 @@ def vellato_pack(geo: str) -> dict:
     data["form_unavailable"] = data.get(
         "form_unavailable",
         "Invio temporaneamente non disponibile. I dati restano nel modulo.",
-    ).replace("hubaurashop.com", "shoptrendcrest.com")
-    data["ty_img_alt"] = data["ty_img_alt"].replace("hubaurashop", "shoptrendcrest")
+    ).replace("shoptrendcrest.com", "shoptrendcrest.com")
+    data["ty_img_alt"] = data["ty_img_alt"].replace("shoptrendcrest", "shoptrendcrest")
     return data
 
 

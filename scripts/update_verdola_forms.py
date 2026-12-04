@@ -15,7 +15,7 @@ FORMS = {
         <input name="uid" type="hidden" value="01a06cc3-a876-7de8-8a76-5d9f60d10a31" />
         <input name="offer" type="hidden" value="326" />
         <input name="lp" type="hidden" value="326" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/de/verdola-326/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/de/verdola-326/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/34w4sa8bxn4pwdhe4xjr7r51qposkvqo"/>
         <input name="_key" type="hidden" value="8b0ecf6ade23f7961c725903cc3d36dbec28f5ad" />
         <div style="margin-top: 10px; text-align: center">
@@ -36,7 +36,7 @@ FORMS = {
         <input name="uid" type="hidden" value="01a06cc3-a876-7de8-8a76-5d9f60d10a31" />
         <input name="offer" type="hidden" value="155" />
         <input name="lp" type="hidden" value="155" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/pl/verdola-155/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/pl/verdola-155/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/34w4sa8bxn4pwdhe4xjr7r51qposkvqo"/>
         <input name="_key" type="hidden" value="b23f619da75edd82809a2b0d50d9b4afe52235bc" />
         <div style="margin-top: 10px; text-align: center">
@@ -57,7 +57,7 @@ FORMS = {
         <input name="uid" type="hidden" value="01a06cc3-a876-7de8-8a76-5d9f60d10a31" />
         <input name="offer" type="hidden" value="154" />
         <input name="lp" type="hidden" value="154" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/sk/verdola-154/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/sk/verdola-154/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/34w4sa8bxn4pwdhe4xjr7r51qposkvqo"/>
         <input name="_key" type="hidden" value="548fe66d30c32e9728530e063fac77f30f6c2bff" />
         <div style="margin-top: 10px; text-align: center">
@@ -78,7 +78,7 @@ FORMS = {
         <input name="uid" type="hidden" value="01a06cc3-a876-7de8-8a76-5d9f60d10a31" />
         <input name="offer" type="hidden" value="153" />
         <input name="lp" type="hidden" value="153" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/hu/verdola-153/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/hu/verdola-153/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/34w4sa8bxn4pwdhe4xjr7r51qposkvqo"/>
         <input name="_key" type="hidden" value="66ed9c1a48573295def72305d421abf37f731ccb" />
         <div style="margin-top: 10px; text-align: center">
@@ -100,7 +100,7 @@ FORMS = {
         <input name="uid" type="hidden" value="01a06cc3-a876-7de8-8a76-5d9f60d10a31" />
         <input name="offer" type="hidden" value="152" />
         <input name="lp" type="hidden" value="152" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/cz/verdola-152/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/cz/verdola-152/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/34w4sa8bxn4pwdhe4xjr7r51qposkvqo"/>
         <input name="_key" type="hidden" value="babb4064cdaa35cb7514d433db5bcd7d149195d2" />
         <div style="margin-top: 10px; text-align: center">
@@ -121,7 +121,7 @@ FORMS = {
         <input name="uid" type="hidden" value="01a06cc3-a876-7de8-8a76-5d9f60d10a31" />
         <input name="offer" type="hidden" value="151" />
         <input name="lp" type="hidden" value="151" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/ro/verdola-151/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/ro/verdola-151/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/34w4sa8bxn4pwdhe4xjr7r51qposkvqo"/>
         <input name="_key" type="hidden" value="dee81748be8799e5e4cb0c04525496e251fa4a30" />
         <div style="margin-top: 10px; text-align: center">

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clone shoproomdock smartwatch-{offer} landings into homeshopspot.com."""
+"""Clone shoproomdock smartwatch-{offer} landings into shoptrendcrest.com."""
 
 from __future__ import annotations
 
@@ -92,7 +92,7 @@ def load_footer_tr(tr_key: str) -> dict:
 
 
 def fetch(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "homeshopspot-clone/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "shoptrendcrest-clone/1.0"})
     with urllib.request.urlopen(req, timeout=120) as resp:
         return resp.read()
 
@@ -160,34 +160,36 @@ def build_footer(geo: str, t: dict, *, page_lang: str) -> str:
       <div>
         <h4 class="site-footer__heading">{t["contacts"]}</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St., Sheridan, WY 82801, United States</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — {t["rights"]}
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {t["rights"]}
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>
 <script>document.querySelectorAll('[data-year]').forEach(function(el){{el.textContent=String(new Date().getFullYear());}});</script>"""
 
 
-def homeshopspotify(html: str, geo: str, offer_id: str) -> str:
+def shoptrendcrestify(html: str, geo: str, offer_id: str) -> str:
     slug = slug_for(offer_id)
     src_prefix = f"shoproomdock.com/{geo}/smartwatch-{offer_id}"
-    dst_prefix = f"homeshopspot.com/{geo}/{slug}"
+    dst_prefix = f"shoptrendcrest.com/{geo}/{slug}"
     html = html.replace(src_prefix, dst_prefix)
-    html = html.replace("shoproomdock.com", "homeshopspot.com")
-    html = html.replace("info@shoproomdock.com", "info@homeshopspot.com")
-    html = html.replace("The Lead Empire L.L.C-FZ", "Northstar Digital Growth LLC")
+    html = html.replace("shoproomdock.com", "shoptrendcrest.com")
+    html = html.replace("info@shoproomdock.com", "info@shoptrendcrest.com")
+    html = html.replace("The Lead Empire L.L.C-FZ", "CAPITALADV S.R.L.")
     html = html.replace(
         "Meydan Grandstand, 6th floor, Meydan Road, Dubai, Emiratos Árabes Unidos",
-        "32 N Gould St., Sheridan, WY 82801, United States",
+        "32 N OldStreet., Milano, WY 00000, United States",
     )
-    ty = f"https://homeshopspot.com/{geo}/{slug}/thank-you.html"
+    ty = f"https://shoptrendcrest.com/{geo}/{slug}/thank-you.html"
     html = re.sub(
         r'<input name="thankyoupage"[^>]*>',
         f'<input name="thankyoupage" type="hidden" value="{ty}"/>',
@@ -195,8 +197,8 @@ def homeshopspotify(html: str, geo: str, offer_id: str) -> str:
         count=1,
     )
     html = re.sub(
-        rf'<link rel="canonical" href="https://homeshopspot\.com/{geo}/smartwatch-{offer_id}/">',
-        f'<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">',
+        rf'<link rel="canonical" href="https://shoptrendcrest\.com/{geo}/smartwatch-{offer_id}/">',
+        f'<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">',
         html,
         count=1,
     )
@@ -271,7 +273,7 @@ def process_landing(html: str, cfg: dict, net) -> str:
     html = strip_gtag(html)
     if "<!-- Meta Pixel Code -->" not in html:
         html = html.replace("<head>", "<head>\n" + META_PIXEL + "\n", 1)
-    html = homeshopspotify(html, geo, offer_id)
+    html = shoptrendcrestify(html, geo, offer_id)
     html = patch_site_config(html, geo, offer_id, cfg["brand"])
     html = patch_form(html, offer_id, net)
     for old, new in cfg.get("price_replace", []):
@@ -307,7 +309,7 @@ def process_thank_you(html: str, cfg: dict, cpa: float) -> str:
     html = strip_gtag(html)
     if "<!-- Meta Pixel Code -->" not in html:
         html = html.replace("<head>", "<head>\n" + META_PIXEL + "\n", 1)
-    html = homeshopspotify(html, geo, offer_id)
+    html = shoptrendcrestify(html, geo, offer_id)
     html = re.sub(r"CONVERSION_VALUE:\s*[0-9.]+", f"CONVERSION_VALUE: {cpa}", html, count=1)
     html = re.sub(
         r"<footer class=\"site-footer\">.*?</footer>",
@@ -352,7 +354,7 @@ def write_index(cfg: dict) -> str:
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{geo}/{slug}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">
 </head>
 <body>
 <p><a href="/{geo}/{slug}/landing.html">{label}</a></p>

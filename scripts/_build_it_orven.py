@@ -7,7 +7,7 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-HUB = ROOT.parent / "hubaurashop.com"
+HUB = ROOT.parent / "shoptrendcrest.com"
 
 
 def footer_from(path: Path) -> str:
@@ -58,9 +58,9 @@ def main() -> None:
 
     html = src_lp.read_text(encoding="utf-8")
     html = html.replace("AW-18390197854", "AW-18510622150")
-    html = html.replace("info@hubaurashop.com", "info@shoptrendcrest.com")
-    html = html.replace("https://hubaurashop.com", "https://shoptrendcrest.com")
-    html = html.replace("hubaurashop", "shoptrendcrest")
+    html = html.replace("info@shoptrendcrest.com", "info@shoptrendcrest.com")
+    html = html.replace("https://shoptrendcrest.com", "https://shoptrendcrest.com")
+    html = html.replace("shoptrendcrest", "shoptrendcrest")
     html = html.replace(
         "https://hook.eu2.make.com/3xoea6yetqcjsx8q7tsh8imvbxeuerjv",
         "https://hook.eu2.make.com/jjsjp6cl5zj8fq7pehjniq4edokmpbvx",
@@ -116,9 +116,9 @@ def main() -> None:
     ty = src_ty.read_text(encoding="utf-8")
     ty = ty.replace("AW-18390197854", "AW-18510622150")
     ty = ty.replace("W3duCOzGg-ocEN7MkMFE", "xfhbCIrl7bUdEMbbxvpE")
-    ty = ty.replace("info@hubaurashop.com", "info@shoptrendcrest.com")
-    ty = ty.replace("https://hubaurashop.com", "https://shoptrendcrest.com")
-    ty = ty.replace("hubaurashop", "shoptrendcrest")
+    ty = ty.replace("info@shoptrendcrest.com", "info@shoptrendcrest.com")
+    ty = ty.replace("https://shoptrendcrest.com", "https://shoptrendcrest.com")
+    ty = ty.replace("shoptrendcrest", "shoptrendcrest")
     ty = re.sub(r"'value': 15\.0", "'value': 17.0", ty)
     ty = ty.replace(
         'href="https://shoptrendcrest.com/it/calvor/thank-you.html"',

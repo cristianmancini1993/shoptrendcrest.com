@@ -69,7 +69,7 @@ def fmt_price(amount: float, currency: str) -> str:
 
 
 def base_url(offer: dict) -> str:
-    return f"https://gadgetshifthub.com/{offer['geo']}/{slug_for(offer)}/"
+    return f"https://shoptrendcrest.com/{offer['geo']}/{slug_for(offer)}/"
 
 
 def ty_url(offer: dict) -> str:
@@ -115,7 +115,7 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ("  FORM_WEBHOOK: '',", "  FORM_WEBHOOK: '',"),
         ("  FORM_KEY: '',", "  FORM_KEY: '',"),
         (
-            "  THANKYOU_URL: 'https://gadgetshifthub.com/it/trimex/thank-you.html',",
+            "  THANKYOU_URL: 'https://shoptrendcrest.com/it/trimex/thank-you.html',",
             f"  THANKYOU_URL: '{ty}',",
         ),
         (
@@ -125,14 +125,14 @@ def index_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
         ("  COOKIE_ACCEPT: 'Accetta',", f"  COOKIE_ACCEPT: '{c['cookie_accept']}',"),
         ("  COOKIE_LEARN: 'Scopri di più'", f"  COOKIE_LEARN: '{c['cookie_learn']}'"),
         (
-            'value="https://gadgetshifthub.com/it/trimex/thank-you.html"',
+            'value="https://shoptrendcrest.com/it/trimex/thank-you.html"',
             f'value="{ty}"',
         ),
         (
             'value="https://hook.eu2.make.com/et3u9cckjin3j6cl6quzp6dp306xptjh"',
             'value=""',
         ),
-        ("https://gadgetshifthub.com/it/trimex/", base),
+        ("https://shoptrendcrest.com/it/trimex/", base),
         ("🔥 SOLO OGGI: -50% SU TRIMEX™ + 2 BATTERIE DA 60 W INCLUSE 🔥", c["topbar"]),
         ("<strong>4,8/5</strong> — Più di <strong>6.200</strong> clienti soddisfatti", c["rating"]),
         ("🛡️ Reso entro 30 giorni + consegna rapida", c["gift"]),
@@ -387,7 +387,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
 
     return [
         ('lang="it"', f'lang="{offer["lang"]}"'),
-        ("https://gadgetshifthub.com/it/trimex/thank-you.html", ty),
+        ("https://shoptrendcrest.com/it/trimex/thank-you.html", ty),
         ("Ordine ricevuto — Attendi la chiamata di conferma | TRIMEX™", c["ty_title"]),
         (
             "Il tuo ordine TRIMEX™ è stato ricevuto. Resta solo un passaggio: rispondere alla chiamata del nostro operatore per confermare i dati.",
@@ -409,7 +409,7 @@ def ty_pairs(c: dict, offer: dict) -> list[tuple[str, str]]:
             "Perfetto — il tuo ordine è in lavorazione. Per completarlo e avviare la spedizione manca solo <strong>la conferma telefonica</strong>.",
             c["ty_sub"],
         ),
-        ("Il team gadgetshifthub al lavoro: call center e logistica COD", c["ty_alt"]),
+        ("Il team shoptrendcrest al lavoro: call center e logistica COD", c["ty_alt"]),
         ("👇 Cosa fare adesso", c["ty_eyebrow"]),
         ("📞 Rispondi alla chiamata di conferma", c["ty_action_title"]),
         (

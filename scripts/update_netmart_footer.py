@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update gadgetshifthub.com footers — account 932 (Netmart LLC) signature format."""
+"""Update shoptrendcrest.com footers — account 932 (CAPITALADV S.R.L.) signature format."""
 
 from __future__ import annotations
 
@@ -9,8 +9,8 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-DOMAIN = "gadgetshifthub.com"
-COMPANY = "Netmart LLC"
+DOMAIN = "shoptrendcrest.com"
+COMPANY = "CAPITALADV S.R.L."
 
 LOCALE = {
     "en": {"powered": "Powered by", "country": "United States"},
@@ -73,10 +73,10 @@ GSH_FOOTER_CSS = """
 """
 
 ADDRESS_MARKERS = (
-    "county of sussex",
+    "oldcounty",
     "16192 coastal",
-    "lewes, de",
-    "19958-3608",
+    "oldplace, de",
+    "00000",
     "stati uniti",
     "united states",
     "estados unidos",
@@ -161,8 +161,8 @@ def entity_html(geo: str, prefix_class: str) -> str:
     return (
         f'<div class="{prefix_class}">'
         f'<p class="{prefix_class}-name"><strong>{COMPANY}</strong></p>'
-        f'<p class="{prefix_class}-address">County of Sussex 16192 Coastal Hwy<br>'
-        f"Lewes, DE 19958-3608, {loc['country']}</p>"
+        f'<p class="{prefix_class}-address">OldCounty 16192 Corso Buenos Aires<br>'
+        f"Milano, DE 00000, {loc['country']}</p>"
         "</div>"
     )
 

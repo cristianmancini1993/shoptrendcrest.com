@@ -317,7 +317,7 @@ def form_html(offer_id: str) -> str:
     geo, slug = cfg["geo"], slug_for(offer_id)
     u = ui_strings(cfg["body_locale"])
     cred = net.FORMS[offer_id]
-    ty = f"https://homeshopspot.com/{geo}/{slug}/thank-you.html"
+    ty = f"https://shoptrendcrest.com/{geo}/{slug}/thank-you.html"
     return f"""<form class="tm-order-form order-form" action="https://offers.adricenetwork.com/forms/html/" method="post">
         <label for="name">{u["form_name_label"]}</label>
         <input id="name" type="text" name="name" autocomplete="name" placeholder="{u["form_name_ph"]}" required><br>
@@ -362,15 +362,17 @@ def build_footer(geo: str, t: dict, *, page_lang: str) -> str:
       <div>
         <h4 class="site-footer__heading">{t["contacts"]}</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St., Sheridan, WY 82801, United States</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — {t["rights"]}
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {t["rights"]}
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>
@@ -503,7 +505,7 @@ def sync_form_snippets() -> None:
     """Rewrite _smartwatch_form_snippets.py from this module."""
     lines = [
         "# -*- coding: utf-8 -*-",
-        '"""Smartwatch order forms (homeshopspot Adrice account)."""',
+        '"""Smartwatch order forms (shoptrendcrest Adrice account)."""',
         "",
         "LANDINGS = {",
     ]

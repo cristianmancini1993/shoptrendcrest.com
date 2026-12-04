@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""LUNO / Asciugatrice — Adrice Network credentials for homeshopspot.com."""
+"""LUNO / Asciugatrice — Adrice Network credentials for shoptrendcrest.com."""
 
 UID = "019fd3ba-5142-7ab3-b965-8163a326c7f9"
 WEBHOOK = "https://hook.eu2.make.com/g9ciwm64dccc1i2ikjd5rmw8caqkqi55"

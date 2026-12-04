@@ -9,7 +9,7 @@ from pathlib import Path
 from it_source import IT
 
 ROOT = Path(__file__).parent
-HUB = ROOT.parents[1] / "hubaurashop.com" / "scripts" / "granvello_i18n"
+HUB = ROOT.parents[1] / "shoptrendcrest.com" / "scripts" / "granvello_i18n"
 PATCH_DIR = ROOT / "patches"
 
 

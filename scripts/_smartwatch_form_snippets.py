@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Smartwatch order forms (homeshopspot Adrice account)."""
+"""Smartwatch order forms (shoptrendcrest Adrice account)."""
 
 LANDINGS = {
     "586": "hr/smartwatch-586/landing.html",
@@ -27,7 +27,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="586" />
         <input name="lp" type="hidden" value="599" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/hr/smartwatch-586/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/hr/smartwatch-586/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="9fb0ba6ece6851dbdeccebfc50d22b4c54b4de1d" />
         <div style="margin-top: 10px; text-align: center">
@@ -46,7 +46,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="779" />
         <input name="lp" type="hidden" value="793" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/si/smartwatch-779/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/si/smartwatch-779/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="2b8c8673491cb39339795be573bc982a4c0f389a" />
         <div style="margin-top: 10px; text-align: center">
@@ -65,7 +65,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="1633" />
         <input name="lp" type="hidden" value="1653" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/pt/smartwatch-1633/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/pt/smartwatch-1633/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="dbd22752cadc6a2d3ce9b1b7c75739b1512873c4" />
         <div style="margin-top: 10px; text-align: center">
@@ -84,7 +84,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="1636" />
         <input name="lp" type="hidden" value="1656" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/lt/smartwatch-1636/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/lt/smartwatch-1636/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="f110456f25e1d3063884f731a6a5417d11d756c4" />
         <div style="margin-top: 10px; text-align: center">
@@ -103,7 +103,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="1842" />
         <input name="lp" type="hidden" value="1862" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/gr/smartwatch-1842/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/gr/smartwatch-1842/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="625bb8f0c8cb3b257c527a16eecf45491712af8e" />
         <div style="margin-top: 10px; text-align: center">
@@ -122,7 +122,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="1843" />
         <input name="lp" type="hidden" value="1863" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/bg/smartwatch-1843/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/bg/smartwatch-1843/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="4254a321e94884658f80d967b6cf4bc75571af86" />
         <div style="margin-top: 10px; text-align: center">
@@ -141,7 +141,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="1844" />
         <input name="lp" type="hidden" value="1864" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/ro/smartwatch-1844/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/ro/smartwatch-1844/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="52bd842ff573b9e3953856765e2489223bc23ed2" />
         <div style="margin-top: 10px; text-align: center">
@@ -160,7 +160,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="2297" />
         <input name="lp" type="hidden" value="2322" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/es/smartwatch-2297/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/es/smartwatch-2297/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="4c254887af0d01dd00a59ef9f591995a6930b311" />
         <div style="margin-top: 10px; text-align: center">
@@ -179,7 +179,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="2934" />
         <input name="lp" type="hidden" value="2968" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/de/smartwatch-2934/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/de/smartwatch-2934/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="d1c2b314392d370dadd867e72d82312eb120dfdc" />
         <div style="margin-top: 10px; text-align: center">
@@ -198,7 +198,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="3141" />
         <input name="lp" type="hidden" value="3175" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/pl/smartwatch-3141/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/pl/smartwatch-3141/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="a17c46696fbf204bb0e96e047adab65275593452" />
         <div style="margin-top: 10px; text-align: center">
@@ -217,7 +217,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="3143" />
         <input name="lp" type="hidden" value="3177" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/cz/smartwatch-3143/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/cz/smartwatch-3143/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="e4b7a95a868df73963bbca845edb8b5f7049ec82" />
         <div style="margin-top: 10px; text-align: center">
@@ -236,7 +236,7 @@ FORMS = {
         <input name="uid" type="hidden" value="019fd3be-dca9-7be5-9ba1-36a2f751f582" />
         <input name="offer" type="hidden" value="3834" />
         <input name="lp" type="hidden" value="3874" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/lv/smartwatch-3834/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/lv/smartwatch-3834/thank-you.html"/>
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/q0jh5heip824afslcv48k22l478ndv4o" />
         <input name="_key" type="hidden" value="aa1b47610c205b02c57724d6a1de0fdc939c7646" />
         <div style="margin-top: 10px; text-align: center">

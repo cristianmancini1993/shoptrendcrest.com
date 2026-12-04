@@ -7,16 +7,16 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "it/trimex"
 OUT = ROOT / "it/trimex-3209"
 OFFER_ID = "3209"
-BASE = f"https://gadgetshifthub.com/it/trimex-{OFFER_ID}/"
+BASE = f"https://shoptrendcrest.com/it/trimex-{OFFER_ID}/"
 TY = f"{BASE}thank-you.html"
 
 
 def patch(html: str) -> str:
     html = html.replace(
-        "https://gadgetshifthub.com/it/trimex/thank-you.html",
+        "https://shoptrendcrest.com/it/trimex/thank-you.html",
         TY,
     )
-    html = html.replace("https://gadgetshifthub.com/it/trimex/", BASE)
+    html = html.replace("https://shoptrendcrest.com/it/trimex/", BASE)
     html = html.replace("PRODUCT_SLUG: 'trimex',", f"PRODUCT_SLUG: 'trimex-{OFFER_ID}',")
     html = html.replace("PRICE: 74.0,", "PRICE: 79.99,")
     html = html.replace("OFFER_NAME: 'TRIMEX IT',", f"OFFER_NAME: 'TRIMEX IT #{OFFER_ID}',")

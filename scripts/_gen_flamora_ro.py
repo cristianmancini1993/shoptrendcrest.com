@@ -118,7 +118,7 @@ new_body = f'''{body_start}🔥 DOAR ASTĂZI: -70% + PLATA LA LIVRARE 🔥</div>
         <input name="lp" type="hidden" value="2732">
         <input name="subid" id="subid" type="hidden" value="">
         <input name="tmfp" id="tmfp" type="hidden" value="">
-        <input name="thankyoupage" type="hidden" value="https://gadgetshifthub.com/ro/flamora/thank-you.html">
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/ro/flamora/thank-you.html">
         <input name="webhook" type="hidden" value="https://hook.eu2.make.com/rk3me12plkw5ubpcoxb9nrx4utnc862q">
         <input name="_key" type="hidden" value="c037650f677ec829c3e24537d0b14ae2102b89e2">
         <button type="submit" class="cta-btn">CONFIRMĂ COMANDA</button>
@@ -246,8 +246,8 @@ trimex = trimex[:start] + new_body + trimex[end:]
 
 # og:image
 trimex = trimex.replace(
-    f"https://gadgetshifthub.com/assets/img/products/flamora/hero.webp?v={V}",
-    f"https://gadgetshifthub.com{IMG}/hero.webp?v={V}",
+    f"https://shoptrendcrest.com/assets/img/products/flamora/hero.webp?v={V}",
+    f"https://shoptrendcrest.com{IMG}/hero.webp?v={V}",
 )
 
 out_dir = ROOT / "ro/flamora"

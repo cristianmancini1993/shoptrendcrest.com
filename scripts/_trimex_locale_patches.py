@@ -45,7 +45,7 @@ COPY_PATCHES = {'cs': {'cookie_text': 'Používáme technické a cookies třetí
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '
@@ -217,7 +217,7 @@ COPY_PATCHES = {'cs': {'cookie_text': 'Používáme technické a cookies třetí
         'ty_h1': 'Rendelését sikeresen rögzítettük!',
         'ty_sub': 'Tökéletes — rendelése feldolgozás alatt áll. A befejezéshez és a szállítás megkezdéséhez már csak a '
                   '<strong>telefonos megerősítés</strong> hiányzik.',
-        'ty_alt': 'A gadgetshifthub csapata munkában: call center és COD logisztika',
+        'ty_alt': 'A shoptrendcrest csapata munkában: call center és COD logisztika',
         'ty_eyebrow': '👇 Mit tegyen most',
         'ty_action_title': '📞 Válaszoljon a megerősítő hívásra',
         'ty_action_body': 'Operátorunk <strong>a következő órákban</strong> felhívja Önt a rendelés és a szállítási '
@@ -390,7 +390,7 @@ COPY_PATCHES = {'cs': {'cookie_text': 'Používáme technické a cookies třetí
         'ty_h1': 'Jūsu pasūtījums ir veiksmīgi reģistrēts!',
         'ty_sub': 'Lieliski — jūsu pasūtījums tiek apstrādāts. Lai to pabeigtu un sāktu piegādi, trūkst tikai '
                   '<strong>telefoniskā apstiprinājuma</strong>.',
-        'ty_alt': 'gadgetshifthub komanda darbā: zvanu centrs un COD loģistika',
+        'ty_alt': 'shoptrendcrest komanda darbā: zvanu centrs un COD loģistika',
         'ty_eyebrow': '👇 Ko darīt tagad',
         'ty_action_title': '📞 Atbildiet uz apstiprinājuma zvanu',
         'ty_action_body': 'Operators jums piezvanīs <strong>tuvāko stundu laikā</strong>, lai apstiprinātu pasūtījumu '
@@ -561,7 +561,7 @@ COPY_PATCHES = {'cs': {'cookie_text': 'Používáme technické a cookies třetí
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '
@@ -732,7 +732,7 @@ COPY_PATCHES = {'cs': {'cookie_text': 'Používáme technické a cookies třetí
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '
@@ -903,7 +903,7 @@ COPY_PATCHES = {'cs': {'cookie_text': 'Používáme technické a cookies třetí
         'ty_h1': 'Vaše objednávka byla úspěšně zaregistrována!',
         'ty_sub': 'Skvělé — vaše objednávka se zpracovává. Pro dokončení a zahájení doručení zbývá pouze '
                   '<strong>telefonické potvrzení</strong>.',
-        'ty_alt': 'Tým gadgetshifthub v práci: call centrum a COD logistika',
+        'ty_alt': 'Tým shoptrendcrest v práci: call centrum a COD logistika',
         'ty_eyebrow': '👇 Co udělat nyní',
         'ty_action_title': '📞 Odpovězte na potvrzovací hovor',
         'ty_action_body': 'Operátor vám zavolá <strong>v následujících hodinách</strong> pro potvrzení objednávky a '

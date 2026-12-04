@@ -27,7 +27,7 @@ _FORM_META = {
         "offer": "1912",
         "lp": "1932",
         "key": "5e68d2a8a6ca4ca1f511e39a64e1e943858ee329",
-        "ty": "https://homeshopspot.com/de/luno-1912/thank-you.html",
+        "ty": "https://shoptrendcrest.com/de/luno-1912/thank-you.html",
     },
     "1915": {
         "labels": ("Keresztnév Vezetéknév*", "Telefon*", "Cím*"),
@@ -40,7 +40,7 @@ _FORM_META = {
         "offer": "1915",
         "lp": "1935",
         "key": "ee927936c4405d2e0b75f5166861a97ddfdf9ce8",
-        "ty": "https://homeshopspot.com/hu/luno-1915/thank-you.html",
+        "ty": "https://shoptrendcrest.com/hu/luno-1915/thank-you.html",
     },
     "2480": {
         "labels": ("Nome próprio Apelido*", "Telefone*", "Endereço*"),
@@ -53,7 +53,7 @@ _FORM_META = {
         "offer": "2480",
         "lp": "2505",
         "key": "e3f08e2ffec11563109788e01d24244d4f7be150",
-        "ty": "https://homeshopspot.com/pt/luno-2480/thank-you.html",
+        "ty": "https://shoptrendcrest.com/pt/luno-2480/thank-you.html",
     },
     "3163": {
         "labels": ("Nombre Apellido*", "Teléfono*", "Dirección*"),
@@ -66,7 +66,7 @@ _FORM_META = {
         "offer": "3163",
         "lp": "3197",
         "key": "58da2c2b87633ee4430cd5f3342f5fc7935ccfd7",
-        "ty": "https://homeshopspot.com/es/luno-3163/thank-you.html",
+        "ty": "https://shoptrendcrest.com/es/luno-3163/thank-you.html",
     },
     "3167": {
         "labels": ("Imię Nazwisko*", "Telefon*", "Adres*"),
@@ -79,7 +79,7 @@ _FORM_META = {
         "offer": "3167",
         "lp": "3201",
         "key": "dfef13a537b06b7ae5e8d50a97bd05e8499f7b67",
-        "ty": "https://homeshopspot.com/pl/luno-3167/thank-you.html",
+        "ty": "https://shoptrendcrest.com/pl/luno-3167/thank-you.html",
     },
     "3169": {
         "labels": ("Jméno Příjmení*", "Telefon*", "Adresa*"),
@@ -92,7 +92,7 @@ _FORM_META = {
         "offer": "3169",
         "lp": "3203",
         "key": "2921bf78363e2342676f5e420c8699846d81f54c",
-        "ty": "https://homeshopspot.com/cz/luno-3169/thank-you.html",
+        "ty": "https://shoptrendcrest.com/cz/luno-3169/thank-you.html",
     },
     "3910": {
         "labels": ("Vārds Uzvārds*", "Tālrunis*", "Adrese*"),
@@ -105,7 +105,7 @@ _FORM_META = {
         "offer": "3910",
         "lp": "3950",
         "key": "b4a6705c18b85cb539bf5c0531874f23e83ec6bc",
-        "ty": "https://homeshopspot.com/lv/luno-3910/thank-you.html",
+        "ty": "https://shoptrendcrest.com/lv/luno-3910/thank-you.html",
     },
     "4321": {
         "labels": ("Meno Priezvisko*", "Telefón*", "Adresa*"),
@@ -118,7 +118,7 @@ _FORM_META = {
         "offer": "4321",
         "lp": "4361",
         "key": "fc4c2ff3ca9f6e538c1c6f349475d1450281c19b",
-        "ty": "https://homeshopspot.com/sk/luno-4321/thank-you.html",
+        "ty": "https://shoptrendcrest.com/sk/luno-4321/thank-you.html",
     },
 }
 

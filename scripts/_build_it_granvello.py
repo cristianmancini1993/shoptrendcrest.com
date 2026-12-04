@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""One-off: shoptrendcrest.com IT granvello from hubaurashop template."""
+"""One-off: shoptrendcrest.com IT granvello from shoptrendcrest template."""
 from __future__ import annotations
 
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-HUB = ROOT.parent / "hubaurashop.com"
+HUB = ROOT.parent / "shoptrendcrest.com"
 
 
 def main() -> None:
@@ -22,9 +22,9 @@ def main() -> None:
 
     html = src
     html = html.replace("AW-18390197854", "AW-18510622150")
-    html = html.replace("info@hubaurashop.com", "info@shoptrendcrest.com")
-    html = html.replace("https://hubaurashop.com", "https://shoptrendcrest.com")
-    html = html.replace("hubaurashop", "shoptrendcrest")
+    html = html.replace("info@shoptrendcrest.com", "info@shoptrendcrest.com")
+    html = html.replace("https://shoptrendcrest.com", "https://shoptrendcrest.com")
+    html = html.replace("shoptrendcrest", "shoptrendcrest")
     html = html.replace(
         "https://hook.eu2.make.com/3xoea6yetqcjsx8q7tsh8imvbxeuerjv",
         "https://hook.eu2.make.com/jjsjp6cl5zj8fq7pehjniq4edokmpbvx",
@@ -48,9 +48,9 @@ def main() -> None:
     ty = ty_src
     ty = ty.replace("AW-18390197854", "AW-18510622150")
     ty = ty.replace("W3duCOzGg-ocEN7MkMFE", "xfhbCIrl7bUdEMbbxvpE")
-    ty = ty.replace("info@hubaurashop.com", "info@shoptrendcrest.com")
-    ty = ty.replace("https://hubaurashop.com", "https://shoptrendcrest.com")
-    ty = ty.replace("hubaurashop", "shoptrendcrest")
+    ty = ty.replace("info@shoptrendcrest.com", "info@shoptrendcrest.com")
+    ty = ty.replace("https://shoptrendcrest.com", "https://shoptrendcrest.com")
+    ty = ty.replace("shoptrendcrest", "shoptrendcrest")
     ty = re.sub(
         r"<footer class=\"site-footer\">.*?</footer>",
         ty_footer_m.group(0),

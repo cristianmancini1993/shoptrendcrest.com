@@ -29,9 +29,9 @@ LOCALES = {
 }
 
 DOMAINS = [
-    "gadgetshifthub.com",
-    "hubaurashop.com",
-    "shopterva.com",
+    "shoptrendcrest.com",
+    "shoptrendcrest.com",
+    "shoptrendcrest.com",
     "shoptrendcrest.com",
     "devicegridbay.com",
     "shoproomdock.com",

@@ -217,9 +217,9 @@ src="https://www.facebook.com/tr?id=1405442415117529&ev=PageView&noscript=1"
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{title}</title>
 <meta name="description" content="{description}">
-<meta name="contact" content="info@homeshopspot.com">
+<meta name="contact" content="info@shoptrendcrest.com">
 <meta name="theme-color" content="#14181f">
-<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -230,7 +230,7 @@ src="https://www.facebook.com/tr?id=1405442415117529&ev=PageView&noscript=1"
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "YardMax™",
-  "image": "https://homeshopspot.com/assets/img/products/yardmax/hero.webp",
+  "image": "https://shoptrendcrest.com/assets/img/products/yardmax/hero.webp",
   "description": "{description}",
   "brand": {{ "@type": "Brand", "name": "YardMax" }},
   "offers": {{
@@ -238,7 +238,7 @@ src="https://www.facebook.com/tr?id=1405442415117529&ev=PageView&noscript=1"
     "price": "{price_schema}",
     "priceCurrency": "{currency}",
     "availability": "https://schema.org/InStock",
-    "url": "https://homeshopspot.com/{geo}/{slug}/landing.html"
+    "url": "https://shoptrendcrest.com/{geo}/{slug}/landing.html"
   }},
   "aggregateRating": {{ "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "12847" }}
 }}
@@ -336,7 +336,7 @@ window.SITE_CONFIG = {{
         <input name="offer" type="hidden" value="{offer_name}" />
         <input name="lp" type="hidden" value="{form_lp}" />
         <input name="subid" id="subid" type="hidden" value="" />
-        <input name="thankyoupage" type="hidden" value="https://homeshopspot.com/{geo}/{slug}/thank-you.html"/>
+        <input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/{geo}/{slug}/thank-you.html"/>
         <input name="webhook" type="hidden" value="{form_webhook}"/>
         <input name="_key" type="hidden" value="{form_key}" />
         <div style="margin-top: 10px; text-align: center">
@@ -512,16 +512,18 @@ window.SITE_CONFIG = {{
       <div>
         <h4 class="site-footer__heading">{contacts}</h4>
         <ul class="site-footer__list">
-          <li><strong>Northstar Digital Growth LLC</strong></li>
-          <li>32 N Gould St.</li>
-          <li>32 N Gould St., Sheridan, WY 82801, Statele Unite</li>
-          <li><a href="mailto:info@homeshopspot.com">info@homeshopspot.com</a></li>
+          <li><strong>CAPITALADV S.R.L.</strong></li>
+          <li>32 N OldStreet.</li>
+          <li>CORSO BUENOS AIRES 64</li>
+          <li>20124 Milano</li>
+          <li>Italy</li>
+          <li><a href="mailto:info@shoptrendcrest.com">info@shoptrendcrest.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>Northstar Digital Growth LLC</strong> — {rights}
-      <a href="/">homeshopspot.com</a>
+      © <span data-year>2026</span> <strong>CAPITALADV S.R.L.</strong> — {rights}
+      <a href="/">shoptrendcrest.com</a>
     </div>
   </div>
 </footer>
@@ -549,7 +551,7 @@ INDEX_TMPL = """<!DOCTYPE html>
 }})();
 </script>
 <meta http-equiv="refresh" content="0;url=/{geo}/{slug}/landing.html">
-<link rel="canonical" href="https://homeshopspot.com/{geo}/{slug}/landing.html">
+<link rel="canonical" href="https://shoptrendcrest.com/{geo}/{slug}/landing.html">
 </head>
 <body>
 <p><a href="/{geo}/{slug}/landing.html">YardMax™</a></p>
@@ -639,7 +641,7 @@ def render_thank_you(geo: str, cfg: dict, t: dict, base_ty: str) -> str:
         t["ty_sub"],
     )
     html = html.replace(
-        "Il team homeshopspot al lavoro: call center e logistica COD", t["ty_alt"]
+        "Il team shoptrendcrest al lavoro: call center e logistica COD", t["ty_alt"]
     )
     html = html.replace("👇 Cosa devi fare adesso", t["ty_eyebrow"])
     html = html.replace("📞 Rispondi alla chiamata di conferma", t["ty_action_title"])
