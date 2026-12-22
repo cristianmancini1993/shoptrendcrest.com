@@ -31,7 +31,7 @@ window.SITE_CONFIG = {
   PRICE: 66,
   OFFER_NAME: 'Nuvia PT',
   LP_ID: 'pt-1633',
-  FORM_ENDPOINT: 'https://TODO-network-endpoint.com/api/lead',
+  FORM_ENDPOINT: 'https://offers.adricenetwork.com/forms/html/',
   SUBMITTING_LABEL: 'A enviar...',
   COOKIE_TEXT: 'Utilizamos cookies técnicos e de terceiros para melhorar a sua experiência e para análise.',
   COOKIE_ACCEPT: 'Aceitar',
@@ -40,7 +40,6 @@ window.SITE_CONFIG = {
 </script>
 <script defer="" src="/assets/js/tracking.js"></script>
 <script defer="" src="/assets/js/main.js"></script>
-<script defer="" src="/assets/js/form-handler.js"></script>
 <style>
 :root{
   --color-bg:#ffffff;
@@ -820,24 +819,25 @@ a{color:inherit;}
 <div class="order-card">
 <h2>Complete a sua encomenda</h2>
 <p>Preencha o formulário — a nossa equipa entrará em contacto para confirmar todos os detalhes.</p>
-<form class="tm-order-form order-form cod-form" novalidate="">
-<div class="cod-form__field">
-<label for="name">Nome e cognome*</label>
-<input autocomplete="name" class="cod-form__input" id="name" minlength="3" name="name" placeholder="Mario Rossi" required="" type="text"/>
-<span class="cod-form__error">Introduza um nome e apelido válidos</span>
+<form action="https://offers.adricenetwork.com/forms/html/" class="tm-order-form order-form" method="post">
+<label for="name">Nome e apelido*</label>
+<input autocomplete="name" id="name" name="name" placeholder="João Silva" required="" type="text"/><br/>
+<label for="tel">Número de telefone*</label>
+<input autocomplete="tel" id="tel" name="tel" placeholder="+351 912 345 678" required="" type="tel"/><br/>
+<label for="street-address">Morada de envio*</label>
+<input autocomplete="street-address" id="street-address" name="street-address" placeholder="Rua das Flores 25, 4000-007 Porto" required="" type="text"/><br/>
+<input name="uid" type="hidden" value="019fd3ba-5142-7ab3-b965-8163a326c7f9"/>
+<input name="offer" type="hidden" value="1633"/>
+<input name="lp" type="hidden" value="1653"/>
+<input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/pt/nuvia/thank-you.html"/>
+<input name="webhook" type="hidden" value="https://hook.eu2.make.com/srey7bhi9b1qapk46soc1q9jpb6iwexk"/>
+<input name="tmfp" type="hidden" value=""/>
+<input name="_key" type="hidden" value="b9fc0df73cc24202cc5110946bcae3353db14462"/>
+<div style="margin-top: 10px; text-align: center">
+<button name="submit" type="submit">CONFIRMAR ENCOMENDA</button>
 </div>
-<div class="cod-form__field">
-<label for="phone">Numero di telefono*</label>
-<input autocomplete="tel" class="cod-form__input" id="phone" name="phone" placeholder="+39 312 345 6789" required="" type="tel"/>
-<span class="cod-form__error">Introduza um número válido</span>
-</div>
-<div class="cod-form__field">
-<label for="address">Indirizzo di consegna*</label>
-<input autocomplete="street-address" class="cod-form__input" id="address" minlength="10" name="address" placeholder="Via Roma 45, Interno 12, 00100 Roma" required="" type="text"/>
-<span class="cod-form__error">Introduza morada completa</span>
-</div>
-<button class="cta-btn" type="submit">CONFIRMAR ENCOMENDA</button>
 <p class="form-note">🔒 Pagamento na entrega · Zero adiantamento · Devolução 30 dias</p>
+<script async="" src="https://offers.adricenetwork.com/forms/html/js-v2/"></script>
 </form>
 </div>
 </div>
@@ -1052,5 +1052,6 @@ a{color:inherit;}
     });
   });
 </script>
+<script crossorigin="anonymous" defer="" src="https://offers.adricenetwork.com/forms/tmfp/"></script>
 </body>
 </html>

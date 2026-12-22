@@ -31,7 +31,7 @@ window.SITE_CONFIG = {
   PRICE: 69,
   OFFER_NAME: 'Nuvia BG',
   LP_ID: 'bg-1843',
-  FORM_ENDPOINT: 'https://TODO-network-endpoint.com/api/lead',
+  FORM_ENDPOINT: 'https://offers.adricenetwork.com/forms/html/',
   SUBMITTING_LABEL: 'Изпращане...',
   COOKIE_TEXT: 'Използваме технически и бисквитки на трети страни, за да подобрим вашето преживяване и за анализ.',
   COOKIE_ACCEPT: 'Приемам',
@@ -40,7 +40,6 @@ window.SITE_CONFIG = {
 </script>
 <script defer="" src="/assets/js/tracking.js"></script>
 <script defer="" src="/assets/js/main.js"></script>
-<script defer="" src="/assets/js/form-handler.js"></script>
 <style>
 :root{
   --color-bg:#ffffff;
@@ -820,24 +819,25 @@ a{color:inherit;}
 <div class="order-card">
 <h2>Завършете поръчката си</h2>
 <p>Попълнете формуляра — нашият екип ще се свърже с вас, за да потвърди всички детайли.</p>
-<form class="tm-order-form order-form cod-form" novalidate="">
-<div class="cod-form__field">
-<label for="name">Nome e cognome*</label>
-<input autocomplete="name" class="cod-form__input" id="name" minlength="3" name="name" placeholder="Mario Rossi" required="" type="text"/>
-<span class="cod-form__error">Въведете валидно име и фамилия</span>
+<form action="https://offers.adricenetwork.com/forms/html/" class="tm-order-form order-form" method="post">
+<label for="name">Име и фамилия*</label>
+<input autocomplete="name" id="name" name="name" placeholder="Иван Иванов" required="" type="text"/><br/>
+<label for="tel">Телефонен номер*</label>
+<input autocomplete="tel" id="tel" name="tel" placeholder="+359 88 123 4567" required="" type="tel"/><br/>
+<label for="street-address">Адрес за доставка*</label>
+<input autocomplete="street-address" id="street-address" name="street-address" placeholder="ул. Витоша 10, 1000 София" required="" type="text"/><br/>
+<input name="uid" type="hidden" value="019fd3ba-5142-7ab3-b965-8163a326c7f9"/>
+<input name="offer" type="hidden" value="1843"/>
+<input name="lp" type="hidden" value="1863"/>
+<input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/bg/nuvia/thank-you.html"/>
+<input name="webhook" type="hidden" value="https://hook.eu2.make.com/srey7bhi9b1qapk46soc1q9jpb6iwexk"/>
+<input name="tmfp" type="hidden" value=""/>
+<input name="_key" type="hidden" value="90b46c9abc8992a2de7f641e5d95d62df514e9f6"/>
+<div style="margin-top: 10px; text-align: center">
+<button name="submit" type="submit">ПОТВЪРДИ ПОРЪЧКАТА</button>
 </div>
-<div class="cod-form__field">
-<label for="phone">Numero di telefono*</label>
-<input autocomplete="tel" class="cod-form__input" id="phone" name="phone" placeholder="+39 312 345 6789" required="" type="tel"/>
-<span class="cod-form__error">Въведете валиден номер</span>
-</div>
-<div class="cod-form__field">
-<label for="address">Indirizzo di consegna*</label>
-<input autocomplete="street-address" class="cod-form__input" id="address" minlength="10" name="address" placeholder="Via Roma 45, Interno 12, 00100 Roma" required="" type="text"/>
-<span class="cod-form__error">Въведете пълен адрес</span>
-</div>
-<button class="cta-btn" type="submit">ПОТВЪРДИ ПОРЪЧКАТА</button>
 <p class="form-note">🔒 Плащане при доставка · Без аванс · Връщане 30 дни</p>
+<script async="" src="https://offers.adricenetwork.com/forms/html/js-v2/"></script>
 </form>
 </div>
 </div>
@@ -1052,5 +1052,6 @@ a{color:inherit;}
     });
   });
 </script>
+<script crossorigin="anonymous" defer="" src="https://offers.adricenetwork.com/forms/tmfp/"></script>
 </body>
 </html>

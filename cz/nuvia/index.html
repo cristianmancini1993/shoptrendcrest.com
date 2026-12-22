@@ -31,7 +31,7 @@ window.SITE_CONFIG = {
   PRICE: 1999,
   OFFER_NAME: 'Nuvia CZ',
   LP_ID: 'cz-3143',
-  FORM_ENDPOINT: 'https://TODO-network-endpoint.com/api/lead',
+  FORM_ENDPOINT: 'https://offers.adricenetwork.com/forms/html/',
   SUBMITTING_LABEL: 'Odesílání...',
   COOKIE_TEXT: 'Používáme technické a cookies třetích stran pro zlepšení vašeho zážitku a analýzu.',
   COOKIE_ACCEPT: 'Přijmout',
@@ -40,7 +40,6 @@ window.SITE_CONFIG = {
 </script>
 <script defer="" src="/assets/js/tracking.js"></script>
 <script defer="" src="/assets/js/main.js"></script>
-<script defer="" src="/assets/js/form-handler.js"></script>
 <style>
 :root{
   --color-bg:#ffffff;
@@ -820,24 +819,25 @@ a{color:inherit;}
 <div class="order-card">
 <h2>Dokončete objednávku</h2>
 <p>Vyplňte formulář — náš tým vás bude kontaktovat a potvrdí všechny detaily.</p>
-<form class="tm-order-form order-form cod-form" novalidate="">
-<div class="cod-form__field">
-<label for="name">Nome e cognome*</label>
-<input autocomplete="name" class="cod-form__input" id="name" minlength="3" name="name" placeholder="Mario Rossi" required="" type="text"/>
-<span class="cod-form__error">Zadejte platné jméno a příjmení</span>
+<form action="https://offers.adricenetwork.com/forms/html/" class="tm-order-form order-form" method="post">
+<label for="name">Jméno a příjmení*</label>
+<input autocomplete="name" id="name" name="name" placeholder="Jan Novák" required="" type="text"/><br/>
+<label for="tel">Telefonní číslo*</label>
+<input autocomplete="tel" id="tel" name="tel" placeholder="+420 601 123 456" required="" type="tel"/><br/>
+<label for="street-address">Doručovací adresa*</label>
+<input autocomplete="street-address" id="street-address" name="street-address" placeholder="Ulice 10, 110 00 Praha" required="" type="text"/><br/>
+<input name="uid" type="hidden" value="019fd3ba-5142-7ab3-b965-8163a326c7f9"/>
+<input name="offer" type="hidden" value="3143"/>
+<input name="lp" type="hidden" value="3177"/>
+<input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/cz/nuvia/thank-you.html"/>
+<input name="webhook" type="hidden" value="https://hook.eu2.make.com/srey7bhi9b1qapk46soc1q9jpb6iwexk"/>
+<input name="tmfp" type="hidden" value=""/>
+<input name="_key" type="hidden" value="86ebac761342c70ab2796914e465450e4ea5212a"/>
+<div style="margin-top: 10px; text-align: center">
+<button name="submit" type="submit">POTVRDIT OBJEDNÁVKU</button>
 </div>
-<div class="cod-form__field">
-<label for="phone">Numero di telefono*</label>
-<input autocomplete="tel" class="cod-form__input" id="phone" name="phone" placeholder="+39 312 345 6789" required="" type="tel"/>
-<span class="cod-form__error">Zadejte platné telefonní číslo</span>
-</div>
-<div class="cod-form__field">
-<label for="address">Indirizzo di consegna*</label>
-<input autocomplete="street-address" class="cod-form__input" id="address" minlength="10" name="address" placeholder="Via Roma 45, Interno 12, 00100 Roma" required="" type="text"/>
-<span class="cod-form__error">Zadejte úplnou adresu</span>
-</div>
-<button class="cta-btn" type="submit">POTVRDIT OBJEDNÁVKU</button>
 <p class="form-note">🔒 Platba na dobírku · Žádná záloha · Vrácení do 30 dnů</p>
+<script async="" src="https://offers.adricenetwork.com/forms/html/js-v2/"></script>
 </form>
 </div>
 </div>
@@ -1052,5 +1052,6 @@ a{color:inherit;}
     });
   });
 </script>
+<script crossorigin="anonymous" defer="" src="https://offers.adricenetwork.com/forms/tmfp/"></script>
 </body>
 </html>

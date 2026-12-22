@@ -31,7 +31,7 @@ window.SITE_CONFIG = {
   PRICE: 299,
   OFFER_NAME: 'Nuvia PL',
   LP_ID: 'pl-3141',
-  FORM_ENDPOINT: 'https://TODO-network-endpoint.com/api/lead',
+  FORM_ENDPOINT: 'https://offers.adricenetwork.com/forms/html/',
   SUBMITTING_LABEL: 'Wysyłanie...',
   COOKIE_TEXT: 'Używamy technicznych plików cookie oraz cookies podmiotów trzecich, aby poprawić Twoje doświadczenie i analizować ruch.',
   COOKIE_ACCEPT: 'Akceptuj',
@@ -40,7 +40,6 @@ window.SITE_CONFIG = {
 </script>
 <script defer="" src="/assets/js/tracking.js"></script>
 <script defer="" src="/assets/js/main.js"></script>
-<script defer="" src="/assets/js/form-handler.js"></script>
 <style>
 :root{
   --color-bg:#ffffff;
@@ -820,24 +819,25 @@ a{color:inherit;}
 <div class="order-card">
 <h2>Dokończ zamówienie</h2>
 <p>Wypełnij formularz — nasz zespół skontaktuje się z Tobą, aby potwierdzić wszystkie szczegóły.</p>
-<form class="tm-order-form order-form cod-form" novalidate="">
-<div class="cod-form__field">
-<label for="name">Nome e cognome*</label>
-<input autocomplete="name" class="cod-form__input" id="name" minlength="3" name="name" placeholder="Mario Rossi" required="" type="text"/>
-<span class="cod-form__error">Podaj prawidłowe imię i nazwisko</span>
+<form action="https://offers.adricenetwork.com/forms/html/" class="tm-order-form order-form" method="post">
+<label for="name">Imię i nazwisko*</label>
+<input autocomplete="name" id="name" name="name" placeholder="Jan Kowalski" required="" type="text"/><br/>
+<label for="tel">Numer telefonu*</label>
+<input autocomplete="tel" id="tel" name="tel" placeholder="+48 512 345 678" required="" type="tel"/><br/>
+<label for="street-address">Adres dostawy*</label>
+<input autocomplete="street-address" id="street-address" name="street-address" placeholder="ul. Kwiatowa 10, 00-001 Warszawa" required="" type="text"/><br/>
+<input name="uid" type="hidden" value="019fd3ba-5142-7ab3-b965-8163a326c7f9"/>
+<input name="offer" type="hidden" value="3141"/>
+<input name="lp" type="hidden" value="3175"/>
+<input name="thankyoupage" type="hidden" value="https://shoptrendcrest.com/pl/nuvia/thank-you.html"/>
+<input name="webhook" type="hidden" value="https://hook.eu2.make.com/srey7bhi9b1qapk46soc1q9jpb6iwexk"/>
+<input name="tmfp" type="hidden" value=""/>
+<input name="_key" type="hidden" value="65daf2495e1b0517cc51a3aa0b57581828423f73"/>
+<div style="margin-top: 10px; text-align: center">
+<button name="submit" type="submit">POTWIERDŹ ZAMÓWIENIE</button>
 </div>
-<div class="cod-form__field">
-<label for="phone">Numero di telefono*</label>
-<input autocomplete="tel" class="cod-form__input" id="phone" name="phone" placeholder="+39 312 345 6789" required="" type="tel"/>
-<span class="cod-form__error">Podaj prawidłowy numer telefonu</span>
-</div>
-<div class="cod-form__field">
-<label for="address">Indirizzo di consegna*</label>
-<input autocomplete="street-address" class="cod-form__input" id="address" minlength="10" name="address" placeholder="Via Roma 45, Interno 12, 00100 Roma" required="" type="text"/>
-<span class="cod-form__error">Podaj pełny adres</span>
-</div>
-<button class="cta-btn" type="submit">POTWIERDŹ ZAMÓWIENIE</button>
 <p class="form-note">🔒 Płatność przy odbiorze · Bez zaliczki · Zwrot do 30 dni</p>
+<script async="" src="https://offers.adricenetwork.com/forms/html/js-v2/"></script>
 </form>
 </div>
 </div>
@@ -1052,5 +1052,6 @@ a{color:inherit;}
     });
   });
 </script>
+<script crossorigin="anonymous" defer="" src="https://offers.adricenetwork.com/forms/tmfp/"></script>
 </body>
 </html>
